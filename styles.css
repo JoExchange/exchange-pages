@@ -1,0 +1,39 @@
+/* The Exchange Noosa — hosted page styles. Everything is scoped under .xp so it can't clash with GHL. */
+.xp{--xp-ink:#231f20;--xp-soft:#4a4546;--xp-cream:#f5f1ea;--xp-teal:#2f6f86;--xp-green:#2e5e50;--xp-plum:#a8487f;--xp-line:#e4ddd1;
+  font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--xp-ink);background:var(--xp-cream);
+  font-size:17px;line-height:1.7;padding:clamp(40px,7vw,96px) 20px;box-sizing:border-box;-webkit-font-smoothing:antialiased}
+.xp *,.xp *::before,.xp *::after{box-sizing:inherit}
+.xp .xp-doc{max-width:760px;margin:0 auto}
+.xp h1,.xp h2{font-family:"Playfair Display",Georgia,serif;font-weight:600;color:var(--xp-ink);letter-spacing:-.01em;margin:0}
+.xp h1{font-size:clamp(38px,6vw,60px);line-height:1.08;margin:.15em 0 .45em}
+.xp h2{font-size:clamp(23px,3vw,29px);line-height:1.25;margin:0 0 .6em;scroll-margin-top:110px}
+.xp .xp-num{color:var(--xp-green)}
+.xp .xp-eyebrow{font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--xp-green);margin:0}
+.xp .xp-meta{color:var(--xp-soft);margin:0 0 .4em}
+.xp .xp-updated{display:inline-block;font-size:14px;font-weight:600;background:#fff;border:1px solid var(--xp-line);border-radius:999px;padding:4px 14px;margin:.6em 0 0}
+.xp .xp-head{padding-bottom:32px;margin-bottom:36px;border-bottom:1px solid var(--xp-line)}
+.xp .xp-lead,.xp .xp-lead p{font-size:19px;line-height:1.65}
+.xp .xp-lead{margin:0 0 44px}
+.xp section{padding:34px 0;border-top:1px solid var(--xp-line)}
+.xp section:first-of-type{border-top:0}
+.xp p{margin:0 0 1em}
+.xp a{color:var(--xp-teal);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.xp a:hover{color:var(--xp-green)}
+.xp ul,.xp ol{margin:0 0 1em;padding-left:1.4em}
+.xp li{margin:0 0 .55em;padding-left:.25em}
+.xp ul li::marker{color:var(--xp-green)}
+.xp ol.xp-clauses{list-style-type:lower-alpha}
+.xp ol.xp-clauses>li::marker{font-weight:600;color:var(--xp-green)}
+.xp ol.xp-clauses>li>p{margin:0 0 .55em}
+.xp .xp-sub{padding-left:1.4em}
+.xp dl.xp-defs{margin:0 0 1em}
+.xp dl.xp-defs dt{font-weight:700;margin:1em 0 .15em}
+.xp dl.xp-defs dd{margin:0}
+.xp .xp-toc{background:#fff;border:1px solid var(--xp-line);border-radius:14px;padding:22px 26px;margin:0 0 20px}
+.xp .xp-toc-title{font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--xp-green);margin:0 0 .6em}
+.xp .xp-toc ol{columns:2;column-gap:32px;margin:0;font-size:15px}
+.xp .xp-toc li{break-inside:avoid;margin:0 0 .3em}
+.xp .xp-toc a{text-decoration:none;color:var(--xp-ink)}
+.xp .xp-toc a:hover{color:var(--xp-teal);text-decoration:underline}
+.xp .xp-fallback{max-width:760px;margin:0 auto;color:var(--xp-soft)}
+@media (max-width:600px){.xp{font-size:16px}.xp .xp-toc ol{columns:1}.xp .xp-lead,.xp .xp-lead p{font-size:17px}}
