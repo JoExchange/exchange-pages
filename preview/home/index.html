@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Exchange Noosa | Coworking, Studio Hire &amp; Pre-loved Fashion in Noosaville</title>
+<meta name="description" content="Coworking and private offices upstairs, a photography and podcast studio and a pre-loved fashion store downstairs. One building at 29 Rene St, Noosaville.">
+<!-- Preview copy: keep out of search until it replaces the live home page -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1600/u_https://assets.cdn.filesafe.space/TbUpGCgowWHplDspXxVn/media/6a447686b76c4ad15aab4216.jpg">
+<style>
+:root{
+  --paper:#FBFAF7;
+  --ink:#000;
+  --soft:#4D4A46;
+  --line:#D9D5CE;
+  --work:#1F6F95;
+  --creative:#2E6B4F;
+  --fashion:#B5477F;
+  --sand:#E9DCC8;
+  --serif:"Abril Fatface",Didot,"Bodoni 72",Georgia,serif;
+  --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  --pad:clamp(20px,4vw,56px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--work);outline-offset:3px}
+.wrap{max-width:1360px;margin:0 auto;padding:0 var(--pad)}
+
+/* Header */
+.top{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:32px;height:76px}
+.logo img{height:30px;width:auto}
+.nav{display:flex;gap:28px;margin-left:auto;font-size:16px;font-weight:500}
+.nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+.nav a:hover{border-color:currentColor}
+.nav .w{color:var(--work)}.nav .c{color:var(--creative)}.nav .f{color:var(--fashion)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px/1 var(--sans);text-decoration:none;white-space:nowrap;transition:background-color .15s,color .15s}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--work)}
+.btn-line{border:1.5px solid currentColor}
+.btn-line:hover{background:#fff;color:var(--ink);border-color:#fff}
+.menu-btn{display:none;margin-left:auto;background:none;border:0;font:600 16px var(--sans);padding:10px 0;cursor:pointer}
+
+/* Hero */
+.hero{position:relative;min-height:min(88vh,860px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#2b2a28}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 25%,rgba(0,0,0,.5) 55%,rgba(0,0,0,.78) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:clamp(36px,6vw,72px)}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(48px,7.6vw,124px);line-height:.98;letter-spacing:-.01em;margin:0}
+.hero h1 span{display:block}
+.hero-foot{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-top:clamp(24px,3vw,40px)}
+.hero-foot p{margin:0;max-width:34ch;font-size:clamp(18px,1.6vw,21px);line-height:1.45}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap}
+.hero .btn-ink{background:#fff;color:var(--ink)}
+.hero .btn-ink:hover{background:var(--sand)}
+@media (prefers-reduced-motion:no-preference){
+  .hero h1 span{opacity:0;transform:translateY(.35em);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+  .hero h1 span:nth-child(2){animation-delay:.18s}
+  @keyframes rise{to{opacity:1;transform:none}}
+}
+
+/* About */
+.about{padding:clamp(72px,10vw,140px) 0}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.about h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4vw,58px);line-height:1.08;margin:0}
+.about .body p{margin:0 0 1.1em;max-width:62ch;color:var(--soft)}
+.about .body p:first-child{color:var(--ink);font-size:20px}
+.where{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:28px;padding-top:22px;border-top:1px solid var(--line);font-size:16px;font-weight:500}
+
+/* The building */
+.building{padding:0 0 clamp(72px,10vw,140px)}
+.building-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
+.building-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(40px,5.4vw,80px);line-height:.98;letter-spacing:-.02em;margin:0}
+.building-head p{margin:0;color:var(--soft);max-width:36ch}
+.house{border:2px solid var(--ink)}
+.floor-label{display:flex;justify-content:space-between;align-items:center;padding:10px clamp(16px,2vw,24px);font-size:15px;font-weight:600;border-bottom:2px solid var(--ink);background:var(--paper)}
+.floor-label span:last-child{font-weight:500;color:var(--soft)}
+.room{position:relative;display:grid;color:#fff;text-decoration:none;overflow:hidden;isolation:isolate}
+.room img{width:100%;height:100%;object-fit:cover;grid-area:1/1;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.room .txt{grid-area:1/1;align-self:end;padding:clamp(20px,3vw,40px);position:relative;z-index:1}
+.room::after{content:"";grid-area:1/1;z-index:0}
+.room h3{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4vw,62px);line-height:1;margin:0 0 .35em}
+.room .line{font-style:italic;font-weight:400;font-size:clamp(19px,1.6vw,23px);margin:0 0 .6em}
+.room .desc{margin:0 0 20px;max-width:46ch;font-size:17px;line-height:1.55}
+.room .go{display:inline-block;font-weight:600;font-size:16px;border-bottom:2px solid currentColor;padding-bottom:2px}
+.room:hover img{transform:scale(1.03)}
+.room:hover .go{border-bottom-width:3px}
+.upstairs{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:520px;background:var(--work)}
+.upstairs img{grid-area:auto;grid-column:2;grid-row:1}
+.upstairs .txt{grid-area:auto;grid-column:1;grid-row:1;align-self:stretch;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start}
+.upstairs img{object-position:75% 50%}
+.downstairs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.downstairs .room{grid-template-rows:minmax(300px,380px) auto}
+.downstairs .room img{grid-area:1/1}
+.downstairs .room .txt{grid-area:2/1;align-self:stretch}
+.downstairs .room+.room{border-left:2px solid var(--ink)}
+.creative{background:var(--creative)}.fashion{background:var(--fashion)}
+
+/* Reviews */
+.reviews{background:var(--ink);color:#fff;padding:clamp(64px,8vw,112px) 0}
+.reviews-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:36px}
+.reviews h2{font-family:var(--serif);font-weight:400;font-size:clamp(36px,4.4vw,64px);line-height:1;letter-spacing:-.02em;margin:0}
+.reviews-head a{font-weight:600;font-size:16px}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(300px,420px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 12px;margin:0 auto;max-width:1360px;scrollbar-width:thin;scrollbar-color:#555 transparent}
+.quote{scroll-snap-align:start;margin:0;padding:28px;border-top:3px solid var(--q,#fff);background:#141414;display:flex;flex-direction:column}
+.quote blockquote{margin:0 0 24px;font-size:19px;line-height:1.5;flex:1}
+.quote figcaption{font-size:15px;color:#bdb8b1;display:flex;justify-content:space-between;gap:12px}
+.quote figcaption b{color:#fff;font-weight:600}
+.stars{color:#F2C14E;letter-spacing:2px;font-size:15px;margin-bottom:14px}
+
+/* Visit */
+.visit{padding:clamp(72px,10vw,132px) 0}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end}
+.visit h2{font-family:var(--serif);font-weight:400;font-size:clamp(48px,7vw,112px);line-height:.92;letter-spacing:-.025em;margin:0}
+.visit dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:14px 28px;font-size:18px}
+.visit dt{color:var(--soft)}
+.visit dd{margin:0;font-weight:500;overflow-wrap:anywhere;min-width:0}
+.visit .wrap>*{min-width:0}
+.visit .btn{margin-top:28px}
+
+/* Footer */
+.foot{border-top:2px solid var(--ink);padding:36px 0 44px;font-size:15px;color:var(--soft)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+.foot a{text-decoration:none}.foot a:hover{text-decoration:underline}
+
+/* Phone */
+@media (max-width:900px){
+  .nav,.top .btn{display:none}
+  .menu-btn{display:block}
+  .top.open .nav{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:var(--paper);padding:16px var(--pad) 24px;gap:8px;border-bottom:1px solid var(--line);font-size:20px}
+  .about .wrap,.visit .wrap{grid-template-columns:1fr}
+  .upstairs{grid-template-columns:1fr;min-height:0}
+  .upstairs img{grid-column:1;grid-row:1;aspect-ratio:4/3}
+  .upstairs .txt{grid-column:1;grid-row:2}
+  .downstairs{grid-template-columns:1fr}
+  .downstairs .room+.room{border-left:0;border-top:2px solid var(--ink)}
+  .hero{min-height:82vh}
+  .hero::after{background:linear-gradient(180deg,rgba(0,0,0,.05) 10%,rgba(0,0,0,.6) 40%,rgba(0,0,0,.82) 100%)}
+  .hero img{object-position:50% 0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://www.theexchangenoosa.com.au/#localbusiness","name":"The Exchange Noosa","url":"https://www.theexchangenoosa.com.au/","telephone":"+61754481935","email":"hello@theexchangenoosa.com.au","address":{"@type":"PostalAddress","streetAddress":"29 Rene Street","addressLocality":"Noosaville","addressRegion":"QLD","postalCode":"4566","addressCountry":"AU"},"geo":{"@type":"GeoCoordinates","latitude":-26.415206,"longitude":153.0425491},"hasMap":"https://maps.app.goo.gl/ZrCDMDpSQFQ7XWkR8","sameAs":["https://www.facebook.com/TheExchangeNoosa/","https://www.instagram.com/theexchangenoosa/"]}
+</script>
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="https://www.theexchangenoosa.com.au/" aria-label="The Exchange Noosa, home">
+      <img src="https://images.leadconnectorhq.com/image/f_webp/q_90/r_640/u_https://assets.cdn.filesafe.space/TbUpGCgowWHplDspXxVn/media/69f9d4ed7167fd9a3577eaa8.png" alt="The Exchange" width="120" height="30">
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a class="w" href="https://www.theexchangenoosa.com.au/work-exchange">The Work Exchange</a>
+      <a class="c" href="https://www.theexchangenoosa.com.au/creative-exchange">The Creative Exchange</a>
+      <a class="f" href="https://www.theexchangenoosa.com.au/fashion-exchange">The Fashion Exchange</a>
+      <a href="https://www.theexchangenoosa.com.au/contact-us">Contact</a>
+    </nav>
+    <a class="btn btn-ink" href="https://api.leadconnectorhq.com/booking/the-exchange/bp/free-trial">Book a free trial</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1600/u_https://assets.cdn.filesafe.space/TbUpGCgowWHplDspXxVn/media/6a447686b76c4ad15aab4216.jpg" alt="The Exchange reception at 29 Rene St, Noosaville" fetchpriority="high">
+    <div class="wrap">
+      <h1><span>Come for the space.</span><span>Stay for the people.</span></h1>
+      <div class="hero-foot">
+        <p>Coworking, private offices, studio hire and pre&#8209;loved fashion under one roof in Noosaville.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-ink" href="https://api.leadconnectorhq.com/booking/the-exchange/bp/free-trial">Book a free cowork trial</a>
+          <a class="btn btn-line" href="#building">See what's inside</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <h2 id="about-h">A place to work, create, shop and actually enjoy showing up every day.</h2>
+      <div class="body">
+        <p>The Exchange started because Noosa needed it. Lots of talented, driven, creative people have moved to this part of the world. They want to work hard and build something, but not in isolation.</p>
+        <p>We aren't just coworking, and we aren't just studio hire. From desks for solo freelancers and sustainable fashion to events that bring 500 people together to dance the night away, community is at the heart of everything we do.</p>
+        <div class="where">
+          <span>29 Rene St, Noosaville</span>
+          <span>Close to the Civic</span>
+          <span>10 minutes to the river</span>
+          <span>10 minutes to the beach</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="building" id="building" aria-labelledby="building-h">
+    <div class="wrap">
+      <div class="building-head">
+        <h2 id="building-h">One building,<br>three exchanges</h2>
+        <p>Work upstairs. Create and shop downstairs. Same people, same coffee.</p>
+      </div>
+
+      <div class="house">
+        <div class="floor-label"><span>Upstairs</span><span>Coworking and offices</span></div>
+        <a class="room upstairs" href="https://www.theexchangenoosa.com.au/work-exchange">
+          <img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/TbUpGCgowWHplDspXxVn/media/6a24ad7849e55f85198fdc66.jpg" alt="Desks and private offices at The Work Exchange" loading="lazy">
+          <div class="txt">
+            <h3>The Work Exchange</h3>
+            <p class="line">Coworking that actually works for you.</p>
+            <p class="desc">Hot desks, dedicated desks and private offices in a space that's focused when you need it and social when you want it. Wi-Fi, printing, tea and coffee, and people worth knowing. Your first week is free.</p>
+            <span class="go">Explore coworking</span>
+          </div>
+        </a>
+
+        <div class="floor-label"><span>Downstairs</span><span>Studio and shop</span></div>
+        <div class="downstairs">
+          <a class="room creative" href="https://www.theexchangenoosa.com.au/creative-exchange">
+            <img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/TbUpGCgowWHplDspXxVn/media/6ac2dd82195f9172ed724fb8.png" alt="A portrait session in The Creative Exchange studio" loading="lazy">
+            <div class="txt">
+              <h3>The Creative Exchange</h3>
+              <p class="line">A studio built for the work you actually do.</p>
+              <p class="desc">Portrait photography, brand shoots and a podcast studio set up for video. Book a session with our photographers, join a workshop or hire the studio yourself.</p>
+              <span class="go">Explore the studio</span>
+            </div>
+          </a>
+          <a class="room fashion" href="https://www.theexchangenoosa.com.au/fashion-exchange">
+            <img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/TbUpGCgowWHplDspXxVn/media/6abddaef10ee4f1556087505.jpg" alt="Racks of pre-loved clothing in The Fashion Exchange" loading="lazy">
+            <div class="txt">
+              <h3>The Fashion Exchange</h3>
+              <p class="line">Pre-loved fashion, done properly.</p>
+              <p class="desc">A curated pre-loved clothing store, open to the public. Sell your pieces alongside ours. This is retail as it should be, not a garage sale.</p>
+              <span class="go">Explore the shop</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" aria-labelledby="reviews-h">
+    <div class="wrap reviews-head">
+      <h2 id="reviews-h">What our community says</h2>
+      <a href="https://maps.app.goo.gl/ZrCDMDpSQFQ7XWkR8">Read all our Google reviews</a>
+    </div>
+    <div class="strip" tabindex="0" aria-label="Google reviews, scroll sideways for more">
+      <figure class="quote" style="--q:var(--work)"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>Such a great coworking space in Noosa. I worked from The Exchange while I was up from Sydney and absolutely loved it. The space is beautiful, relaxed and has everything you need to actually get some work done.</blockquote><figcaption><b>Sarahjayne Samra</b><span>Coworking</span></figcaption></figure>
+      <figure class="quote" style="--q:var(--fashion)"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>This shop is so beautiful! I found so many inexpensive clothes and now I have to send a package to Germany. 😆 It's definitely worth checking out!!!</blockquote><figcaption><b>Charlini</b><span>Fashion</span></figcaption></figure>
+      <figure class="quote" style="--q:var(--work)"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>I love working from the Work Exchange. It's such a refreshing space to be in, with a great vibe and team, lots of natural light, and a good variety of working spaces. Highly recommend.</blockquote><figcaption><b>Elise van Boxtel</b><span>Coworking</span></figcaption></figure>
+      <figure class="quote" style="--q:var(--fashion)"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>Best thift clothing store in Queensland!</blockquote><figcaption><b>Annette Pack</b><span>Fashion</span></figcaption></figure>
+      <figure class="quote" style="--q:var(--work)"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>Jo &amp; the team have done a wonderful job with this space ⭐️ I hot desked for 2 days here &amp; the amenities &amp; vibe were both fantastic. Great central location in Noosa, awesome little cafe downstairs too</blockquote><figcaption><b>Belinda Vale</b><span>Coworking</span></figcaption></figure>
+      <figure class="quote" style="--q:var(--fashion)"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>The guy was super friendly and the clothes were very reasonably priced. I bought a pair of shorts for $7 in great condition. Highly recommended :)</blockquote><figcaption><b>Elena Otaño</b><span>Fashion</span></figcaption></figure>
+      <figure class="quote" style="--q:var(--work)"><div class="stars" aria-label="5 stars">★★★★★</div><blockquote>This space has been so thoughtfully created! It has a great selection of comfortable seated and standing desk options, tech accessories, nice temperature control, meeting rooms and even a podcast studio being built.</blockquote><figcaption><b>Christine Stoeckert</b><span>Coworking</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <h2 id="visit-h">Come and have a look.</h2>
+      <div>
+        <dl>
+          <dt>Address</dt><dd><a href="https://maps.app.goo.gl/ZrCDMDpSQFQ7XWkR8">29 Rene St, Noosaville QLD 4566</a></dd>
+          <dt>Phone</dt><dd><a href="tel:+61754481935">07 5448 1935</a></dd>
+          <dt>Email</dt><dd><a href="mailto:hello@theexchangenoosa.com.au">hello@theexchangenoosa.com.au</a></dd>
+          <dt>Coworking</dt><dd>Weekdays, 8:30am to 5:30pm</dd>
+        </dl>
+        <a class="btn btn-ink" href="https://api.leadconnectorhq.com/booking/the-exchange/bp/free-trial">Book a free cowork trial</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 The Exchange Noosa</span>
+    <nav aria-label="Footer">
+      <a href="https://www.theexchangenoosa.com.au/work-exchange">The Work Exchange</a>
+      <a href="https://www.theexchangenoosa.com.au/creative-exchange">The Creative Exchange</a>
+      <a href="https://www.theexchangenoosa.com.au/fashion-exchange">The Fashion Exchange</a>
+      <a href="https://www.theexchangenoosa.com.au/contact-us">Contact</a>
+      <a href="https://www.facebook.com/TheExchangeNoosa/">Facebook</a>
+      <a href="https://www.instagram.com/theexchangenoosa/">Instagram</a>
+      <a href="https://www.theexchangenoosa.com.au/creative-exchange/privacy">Privacy</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function(){var t=document.getElementById('top'),b=t.querySelector('.menu-btn');
+b.addEventListener('click',function(){var o=t.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu';});})();
+</script>
+</body>
+</html>
