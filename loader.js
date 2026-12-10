@@ -2,7 +2,7 @@
  * The Exchange Noosa — hosted content loader.
  * Paste into a GHL Custom HTML/JS element:
  *   <div data-xp-page="privacy"></div>
- *   <script src="https://YOUR-USERNAME.github.io/exchange-pages/loader.js" defer></script>
+ *   <script src="https://joexchange.github.io/exchange-pages/loader.js" defer></script>
  * The page name matches a file in /pages (privacy, work-exchange-terms, ...).
  */
 (function () {

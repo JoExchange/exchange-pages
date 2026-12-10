@@ -7,7 +7,7 @@ Each GHL page has one Custom HTML/JS element containing:
 
 ```html
 <div data-xp-page="PAGE-NAME"></div>
-<script src="https://YOUR-USERNAME.github.io/exchange-pages/loader.js" defer></script>
+<script src="https://joexchange.github.io/exchange-pages/loader.js" defer></script>
 ```
 
 The loader pulls `pages/PAGE-NAME.html` from this repo and shows it inside the GHL page, between the site's own header and footer. Edit the file here, and the live page changes within a few minutes (GitHub Pages rebuild plus a one-minute cache).
