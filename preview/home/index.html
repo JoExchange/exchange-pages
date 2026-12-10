@@ -122,7 +122,10 @@ h1 em,h2 em{font-style:italic;font-weight:600;display:block}
 .reviews-head a{font-weight:600;font-size:16px}
 .strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(300px,420px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad) 12px;margin:0 auto;max-width:1360px;scrollbar-width:thin;scrollbar-color:#555 transparent}
 .quote{scroll-snap-align:start;margin:0;padding:28px;border-top:3px solid var(--q,#fff);background:#141414;display:flex;flex-direction:column}
-.quote blockquote{margin:0 0 24px;font-size:19px;line-height:1.5;flex:1}
+.strip{align-items:start}
+.quote blockquote{margin:0 0 16px;font-size:19px;line-height:1.5;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
+.quote.open blockquote{display:block;-webkit-line-clamp:unset}
+.quote .more{align-self:flex-start;background:none;border:0;padding:0;margin:0 0 20px;color:#fff;font:600 15px var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .quote figcaption{font-size:15px;color:#bdb8b1;display:flex;justify-content:space-between;gap:12px}
 .quote figcaption b{color:#fff;font-weight:600}
 .stars{color:#F2C14E;letter-spacing:2px;font-size:15px;margin-bottom:14px}
@@ -310,6 +313,7 @@ h1 em,h2 em{font-style:italic;font-weight:600;display:block}
 <script>
 (function(){var t=document.getElementById('top'),b=t.querySelector('.menu-btn');
 b.addEventListener('click',function(){var o=t.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu';});})();
+(function(){document.querySelectorAll('.quote').forEach(function(f){var q=f.querySelector('blockquote');if(q.scrollHeight<=q.clientHeight+2)return;var m=document.createElement('button');m.className='more';m.type='button';m.textContent='Read more';m.setAttribute('aria-expanded','false');m.addEventListener('click',function(){var o=f.classList.toggle('open');m.textContent=o?'Show less':'Read more';m.setAttribute('aria-expanded',o);});q.after(m);});})();
 </script>
 </body>
 </html>
