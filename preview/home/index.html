@@ -100,7 +100,9 @@ h1 em,h2 em{font-style:italic;font-weight:600;display:block}
 .upstairs{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:520px;background:var(--work)}
 .upstairs img{grid-area:auto;grid-column:2;grid-row:1}
 .upstairs .txt{grid-area:auto;grid-column:1;grid-row:1;align-self:stretch;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start}
-.upstairs img{object-position:50% 50%}
+.upstairs .ph{grid-column:2;grid-row:1;overflow:hidden;min-height:0}
+.upstairs .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;transform:scale(1.18);transform-origin:50% 45%}
+.upstairs:hover .ph img{transform:scale(1.21)}
 .downstairs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
 .downstairs .room{grid-template-rows:minmax(300px,380px) auto}
 .downstairs .room img{grid-area:1/1}
@@ -154,7 +156,7 @@ h1 em,h2 em{font-style:italic;font-weight:600;display:block}
   .top.open .nav{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:var(--paper);padding:16px var(--pad) 24px;gap:8px;border-bottom:1px solid var(--line);font-size:20px}
   .about .wrap,.visit .wrap{grid-template-columns:1fr}
   .upstairs{grid-template-columns:1fr;min-height:0}
-  .upstairs img{grid-column:1;grid-row:1;aspect-ratio:4/3}
+  .upstairs .ph{grid-column:1;grid-row:1;aspect-ratio:4/3}
   .upstairs .txt{grid-column:1;grid-row:2}
   .downstairs{grid-template-columns:1fr}
   .hero{min-height:82vh}
@@ -226,7 +228,7 @@ h1 em,h2 em{font-style:italic;font-weight:600;display:block}
       <div class="house">
         <div class="floor-label"><span>Street Level</span><span>Coworking &amp; Offices</span></div>
         <a class="room upstairs" href="https://www.theexchangenoosa.com.au/work-exchange">
-          <img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1400/u_https://files.leadconnectorhq.com/file/6abcb583dbed623a52fca4af/office044-1.jpg" alt="The bright shared workspace at The Work Exchange" loading="lazy">
+          <div class="ph"><img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1400/u_https://files.leadconnectorhq.com/file/6abcb583dbed623a52fca4af/office044-1.jpg" alt="The bright shared workspace at The Work Exchange" loading="lazy"></div>
           <div class="txt">
             <h3>The <span class="kw">Work</span> Exchange</h3>
             <p class="line">Like working from home but better.</p>
