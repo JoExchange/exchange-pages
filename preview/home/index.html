@@ -105,6 +105,12 @@ h1 em,h2 em{font-style:italic;font-weight:600;display:block}
 .downstairs .room .txt{grid-area:2/1;align-self:stretch}
 
 .creative{background:var(--creative)}.fashion{background:var(--fashion)}
+/* Light text panels so each key word can carry its exchange colour, like the logos */
+.room{color:var(--ink);background:#fff!important;box-shadow:inset 0 0 0 1px var(--line)}
+.room .desc{color:var(--soft)}
+.upstairs .kw,.upstairs .go{color:var(--work)}
+.creative .kw,.creative .go{color:var(--creative)}
+.fashion .kw,.fashion .go{color:var(--fashion)}
 
 /* Reviews */
 .reviews{background:var(--ink);color:#fff;padding:clamp(64px,8vw,112px) 0}
@@ -215,7 +221,7 @@ h1 em,h2 em{font-style:italic;font-weight:600;display:block}
         <a class="room upstairs" href="https://www.theexchangenoosa.com.au/work-exchange">
           <img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/TbUpGCgowWHplDspXxVn/media/6a24ad7849e55f85198fdc66.jpg" alt="Desks and private offices at The Work Exchange" loading="lazy">
           <div class="txt">
-            <h3>The Work Exchange</h3>
+            <h3>The <span class="kw">Work</span> Exchange</h3>
             <p class="line">Coworking that actually works for you.</p>
             <p class="desc">Hot desks, dedicated desks and private offices in a space that's focused when you need it and social when you want it. Wi-Fi, printing, tea and coffee, and people worth knowing. Your first week is free.</p>
             <span class="go">Explore coworking</span>
@@ -227,7 +233,7 @@ h1 em,h2 em{font-style:italic;font-weight:600;display:block}
           <a class="room creative" href="https://www.theexchangenoosa.com.au/creative-exchange">
             <img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/TbUpGCgowWHplDspXxVn/media/6ac2dd82195f9172ed724fb8.png" alt="A portrait session in The Creative Exchange studio" loading="lazy">
             <div class="txt">
-              <h3>The Creative Exchange</h3>
+              <h3>The <span class="kw">Creative</span> Exchange</h3>
               <p class="line">A studio built for the work you actually do.</p>
               <p class="desc">Portrait photography, brand shoots and a podcast studio set up for video. Book a session with our photographers, join a workshop or hire the studio yourself.</p>
               <span class="go">Explore the studio</span>
@@ -236,7 +242,7 @@ h1 em,h2 em{font-style:italic;font-weight:600;display:block}
           <a class="room fashion" href="https://www.theexchangenoosa.com.au/fashion-exchange">
             <img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1200/u_https://assets.cdn.filesafe.space/TbUpGCgowWHplDspXxVn/media/6abddaef10ee4f1556087505.jpg" alt="Racks of pre-loved clothing in The Fashion Exchange" loading="lazy">
             <div class="txt">
-              <h3>The Fashion Exchange</h3>
+              <h3>The <span class="kw">Fashion</span> Exchange</h3>
               <p class="line">Pre-loved fashion, done properly.</p>
               <p class="desc">A curated pre-loved clothing store, open to the public. Sell your pieces alongside ours. This is retail as it should be, not a garage sale.</p>
               <span class="go">Explore the shop</span>
