@@ -17,9 +17,9 @@
   --ink:#000;
   --soft:#4D4A46;
   --line:#D9D5CE;
-  --work:#1F6F95;
-  --creative:#2E6B4F;
-  --fashion:#B5477F;
+  --work:#2F6F86;--work-tint:#DFE7EA;
+  --creative:#2E5E50;--creative-tint:#DDE6E2;
+  --fashion:#A8487F;--fashion-tint:#F6E6EF;
   --sand:#E9DCC8;
   --serif:"Playfair Display",Georgia,serif;
   --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
@@ -106,8 +106,9 @@ h1 em,h2 em{font-style:italic;font-weight:600;display:block}
 .downstairs .room .txt{grid-area:2/1;align-self:stretch}
 
 .creative{background:var(--creative)}.fashion{background:var(--fashion)}
-/* Light text panels so each key word can carry its exchange colour, like the logos */
-.room{color:var(--ink);background:#fff!important;box-shadow:inset 0 0 0 1px var(--line)}
+/* Muted tint panels, key word and link in the darker shade of the same colour */
+.room{color:var(--ink)}
+.upstairs{background:var(--work-tint)!important}.creative{background:var(--creative-tint)!important}.fashion{background:var(--fashion-tint)!important}
 .room .desc{color:var(--soft)}
 .upstairs .kw,.upstairs .go{color:var(--work)}
 .creative .kw,.creative .go{color:var(--creative)}
