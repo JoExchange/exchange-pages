@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow"><title>Shop My Style tile</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{--paper:#FBFAF7;--ink:#231F20;--soft:#4D4A46;--pink:#D357A1;--tint:#F9E9F3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);font-family:'DM Sans',sans-serif;color:var(--ink)}
+.tile{width:1080px;height:1080px;padding:56px;display:grid;grid-template-columns:1fr 1fr;gap:20px;background:var(--paper);position:relative;overflow:hidden}
+.ph{border-radius:36px;overflow:hidden;position:relative;background:#eee}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.panel{background:var(--tint);border-radius:36px;padding:52px 48px;display:flex;flex-direction:column}
+h1{font-family:'Playfair Display',serif;font-weight:500;letter-spacing:-0.035em;line-height:0.95;font-size:92px}
+h1 em{color:var(--pink);font-style:italic}
+.wm{font-family:'Playfair Display',serif;font-size:30px;letter-spacing:-0.02em}
+.wm b{color:var(--pink);font-weight:600}
+p.body{font-size:28px;line-height:1.4;margin-top:28px}
+.pill{display:inline-block;background:var(--ink);color:var(--paper);border-radius:999px;padding:16px 28px;font-size:24px;font-weight:600}
+.addr{font-size:22px;color:var(--soft);margin-top:14px}
+/* square layout */
+.sq .left{display:grid;grid-template-rows:1fr 1fr;gap:20px}
+.sq .panel{grid-row:1}
+/* story */
+.story{width:1080px;height:1920px;padding:72px 64px;display:flex;flex-direction:column;gap:22px;background:var(--paper)}
+.story .photos{display:grid;grid-template-columns:1.15fr 1fr;gap:22px;height:900px}
+.story .photos .stack{display:grid;grid-template-rows:1fr 1fr;gap:22px}
+.story .panel{flex:1;padding:64px 60px}
+.story h1{font-size:150px}
+.story p.body{font-size:36px}
+.story .pill{font-size:30px;padding:20px 34px}
+.story .addr{font-size:28px}
+</style></head><body>
+
+<div class="tile sq" id="square">
+  <div class="panel">
+    <div class="wm">The <b>Fashion</b> Exchange</div>
+    <h1 style="margin-top:auto">Shop My<br><em>Style</em></h1>
+    <p class="body">I'm selling my pre-loved clothing at The Fashion Exchange. Come and find my pieces and help keep fashion out of landfill.</p>
+    <div style="margin-top:34px"><span class="pill">@theexchangenoosa</span></div>
+    <div class="addr">Lower Level, 29 Rene St, Noosaville</div>
+  </div>
+  <div class="left">
+    <div class="ph"><img src="img/shopfloor.jpg" alt="A shopper browsing rails of pre-loved dresses at The Fashion Exchange" style="object-position:50% 40%"></div>
+    <div class="ph"><img src="img/rack-glass.jpg" alt="A glass of bubbles held up in front of a rail of colourful pre-loved clothes" style="object-position:50% 45%"></div>
+  </div>
+</div>
+
+<div class="story" id="story">
+  <div class="photos">
+    <div class="ph"><img src="img/cardigan.jpg" alt="A woman in a bright knitted cardigan and black denim shorts" style="object-position:50% 25%"></div>
+    <div class="stack">
+      <div class="ph"><img src="img/shopfloor.jpg" alt="A shopper browsing rails of pre-loved dresses at The Fashion Exchange" style="object-position:50% 40%"></div>
+      <div class="ph"><img src="img/rack-glass.jpg" alt="A glass of bubbles held up in front of a rail of colourful pre-loved clothes" style="object-position:50% 45%"></div>
+    </div>
+  </div>
+  <div class="panel">
+    <div class="wm" style="font-size:40px">The <b>Fashion</b> Exchange</div>
+    <h1 style="margin-top:auto">Shop My<br><em>Style</em></h1>
+    <p class="body">I'm selling my pre-loved clothing at The Fashion Exchange. Come and find my pieces and help keep fashion out of landfill.</p>
+    <div style="margin-top:44px"><span class="pill">@theexchangenoosa</span></div>
+    <div class="addr">Lower Level, 29 Rene St, Noosaville</div>
+  </div>
+</div>
+</body></html>
