@@ -67,7 +67,14 @@ Contact: hello@theexchangenoosa.com.au · 07 5448 1935 · Google Business Profil
 
 ## Photos
 
-- Use Jo's real photos from the GHL media library (The Exchange Noosa sub-account), at full resolution. Serve them through the GHL resizer: `https://images.leadconnectorhq.com/image/f_webp/q_80/r_1400/u_<original file URL>`.
+- **Main photo library:** Jo's Google Drive folder "1 Shared Media" (https://drive.google.com/drive/folders/1lO_ROLj8N25PyplCm0cZlgmhBdXx4fXl). Everything in it is approved for the website, including client portraits; Jo has confirmed these are there to be used. Useful folders under Media > Images:
+  - **Office > Selects:** professional photos of the space (reception, offices, coworking, lounge)
+  - **Selects:** studio portraits (family, maternity, kids) for The Creative Exchange
+  - **Work Exchange…, Fashion Exchange…, Exchange Social…:** photos for each exchange
+  - **Website Assets, Headshots, Jono's Images, Test Shoots:** extra options
+  - Avoid **Stock Images** and any **Downloads** or **Clips** of other people's photos.
+- **Also available:** the GHL media library (The Exchange Noosa sub-account).
+- Use full-resolution files. Convert iPhone HEIC files to JPG or WebP, at most 1600px wide, before adding them to the site. GHL images can be served through the GHL resizer: `https://images.leadconnectorhq.com/image/f_webp/q_80/r_1400/u_<original file URL>`.
 - Choices Jo has approved:
   - Home hero: the reception with the Exchange sign.
   - Work: the bright room with windows and greenery (`office044-1.jpg`), zoomed in 25%.
