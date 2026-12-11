@@ -111,32 +111,36 @@
     <h2>From Wardrobe<br><em class="pink">to Shop Floor</em></h2>
     <p>Nine simple steps, start to finish. Here's how to get your pieces ready.</p>
   </div>
-  <div class="steps" style="grid-template-rows:auto 46mm auto">
-    <div class="step">
+  <div class="steps" style="grid-template-areas:'s1 s2' 's3 s4' 'ph s4';grid-template-rows:auto auto 1fr">
+    <div class="step" style="grid-area:s1">
       <div class="n">1</div>
       <h3>Clear out your wardrobe</h3>
       <p>Make a day of it and pull out anything that isn't bringing you joy.</p>
     </div>
-    <div class="step">
+    <div class="step" style="grid-area:s2">
       <div class="n">2</div>
       <h3>Choose your hangers</h3>
       <p>Now you know how many pieces you have to sell. Rent 10, 20 or 40 hangers for 2 or 4 weeks. One item per hanger, so bring your best pieces.</p>
     </div>
-    <div class="step photo-step"><div class="photo"><img src="img/rack-glass.jpg" alt="A hand holding a glass of bubbles in front of a rail of colourful pre-loved shirts and dresses" style="object-position:50% 40%"></div></div>
-    <div class="step photo-step"><div class="photo"><img src="img/cord-collar.jpg" alt="A smiling woman in a brown corduroy jacket with a sherpa collar and a paisley scarf tied in her hair" style="object-position:50% 30%"></div></div>
-    <div class="step">
+    <div class="step" style="grid-area:s3">
       <div class="n">3</div>
       <h3>Book your drop-off</h3>
       <p>Book online, choose your hangers and pick your drop-off date. You pay at checkout.</p>
     </div>
-    <div class="step">
+    <div class="step photo-step" style="grid-area:ph"><div class="photo"><img src="img/cord-collar.jpg" alt="A smiling woman in a brown corduroy jacket with a sherpa collar and a paisley scarf tied in her hair" style="object-position:50% 30%"></div></div>
+    <div class="step" style="grid-area:s4">
       <div class="n">4</div>
       <h3>Prepare for sale</h3>
       <ul class="ticks">
         <li>Make sure every item is clean and not wrinkled. We won't put your items in store if they're not clean and ready to sell.</li>
         <li>Decide on your prices and use our pink price tags. Once you've booked, pop into the store to collect them.</li>
+        <li>Rather we tagged them for you? Choose our tagging service when you book.</li>
         <li>Take a clear photo of each item with its tag showing and upload them using the link in your confirmation email. This helps us track items back to you if a tag comes off.</li>
       </ul>
+      <div class="split" style="margin-top:4mm">
+        <div style="background:var(--pink-tint)"><b>85 / 15</b>You tag your items</div>
+        <div style="background:var(--pink-tint)"><b>50 / 50</b>We tag them for you</div>
+      </div>
     </div>
   </div>
   <div class="foot"><span>Lower Level, 29 Rene St, Noosaville</span><span>theexchangenoosa.com.au</span></div>
@@ -145,15 +149,11 @@
 <!-- Page 3: steps 5 to 9 -->
 <section class="page">
   <div class="topbar"><span class="wordmark">The <b>Fashion</b> Exchange</span><span class="pg">How it works</span></div>
-  <div class="steps" style="grid-template-rows:auto 58mm 46mm auto">
+  <div class="steps" style="grid-template-rows:auto 66mm 56mm auto">
     <div class="step tint">
       <div class="n">5</div>
       <h3>Drop your items in</h3>
-      <p>Bring your items in on your drop-off date. Tag them yourself with our free tags, or choose our tagging service when you book and we'll do it for you.</p>
-      <div class="split">
-        <div><b>85 / 15</b>You tag your items</div>
-        <div><b>50 / 50</b>We tag them for you</div>
-      </div>
+      <p>Bring your clean, tagged items in on your drop-off date and we'll get them onto the rails.</p>
     </div>
     <div class="step">
       <div class="n">6</div>
