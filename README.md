@@ -16,6 +16,7 @@ The loader pulls `pages/PAGE-NAME.html` from this repo and shows it inside the G
 |---|---|---|
 | Privacy Policy | /creative-exchange/privacy | `privacy` |
 | The Work Exchange Terms | /work-exchange-terms | `work-exchange-terms` |
+| Hanger Rental Terms | /fashion-exchange-terms | `fashion-exchange-terms` |
 
 ## Files
 - `loader.js`: the script GHL loads. Don't rename it.
