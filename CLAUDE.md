@@ -49,12 +49,11 @@ Contact: hello@theexchangenoosa.com.au · 07 5448 1935 · Google Business Profil
 | Work tint | `#DEEBEF` | Work panel background |
 | Creative | `#005541` | Creative key words, links, accents |
 | Creative tint | `#DEE9E6` | Creative panel background |
-| Fashion | `#FF66C4` | Fashion key words, links, accents |
-| Fashion tint | `#FFEBF7` | Fashion panel background |
+| Fashion | `#D357A1` | Fashion key words, links, accents |
+| Fashion tint | `#F9E9F3` | Fashion panel background |
 
 - Exchange panels use the **pale tint** as background, with the key word and link in the **dark shade of the same colour** ("green on green"). Never put dark text on the mid-tone colour; it's hard to read.
-- Ink, Work, Creative and Fashion match the Canva brand kit "The Exchange Noosa" exactly. Tints are 13% of each colour on white. Don't invent new brand colours.
-- The Fashion pink is light: fine for big headline words, too faint for small text and links on light backgrounds.
+- Ink, Work and Creative match the Canva brand kit "The Exchange Noosa" exactly. Fashion is Jo's chosen midway between the Canva pink (#FF66C4) and the old site pink (#A8487F). Tints are 13% of each colour on white. Don't invent new brand colours.
 
 ## Shape and layout
 
