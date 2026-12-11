@@ -41,19 +41,20 @@ Contact: hello@theexchangenoosa.com.au · 07 5448 1935 · Google Business Profil
 | Token | Hex | Use |
 | --- | --- | --- |
 | Paper | `#FBFAF7` | Page background |
-| Ink | `#000000` | Main text, dark buttons |
+| Ink | `#231F20` | Main text, dark buttons (Canva brand black) |
 | Soft | `#4D4A46` | Secondary text |
 | Line | `#D9D5CE` | Hairlines and dividers |
 | Sand | `#E9DCC8` | Small warm accents |
-| Work | `#2F6F86` | Work key words, links, accents |
-| Work tint | `#DFE7EA` | Work panel background |
-| Creative | `#2E5E50` | Creative key words, links, accents |
-| Creative tint | `#DDE6E2` | Creative panel background |
-| Fashion | `#A8487F` | Fashion key words, links, accents |
-| Fashion tint | `#F6E6EF` | Fashion panel background |
+| Work | `#046285` | Work key words, links, accents |
+| Work tint | `#DEEBEF` | Work panel background |
+| Creative | `#005541` | Creative key words, links, accents |
+| Creative tint | `#DEE9E6` | Creative panel background |
+| Fashion | `#FF66C4` | Fashion key words, links, accents |
+| Fashion tint | `#FFEBF7` | Fashion panel background |
 
 - Exchange panels use the **pale tint** as background, with the key word and link in the **dark shade of the same colour** ("green on green"). Never put dark text on the mid-tone colour; it's hard to read.
-- These match the colours already set in the GHL site. Don't invent new brand colours.
+- Ink, Work, Creative and Fashion match the Canva brand kit "The Exchange Noosa" exactly. Tints are 13% of each colour on white. Don't invent new brand colours.
+- The Fashion pink is light: fine for big headline words, too faint for small text and links on light backgrounds.
 
 ## Shape and layout
 
