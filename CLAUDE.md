@@ -1,0 +1,106 @@
+# The Exchange Noosa website: instructions for Claude
+
+This repo holds the website for The Exchange Noosa (theexchangenoosa.com.au), owned by Jo Yates. Read this whole file before designing, writing or changing any page. These are Jo's standing rules. Where a page already follows them, match it. Where it doesn't, fix it.
+
+The reference build is `preview/home/index.html`. When in doubt, copy how that page does it.
+
+## The business
+
+One building at 29 Rene St, Noosaville QLD 4566, with three businesses (the "exchanges"):
+
+| Exchange | What it is | Level | Colour |
+| --- | --- | --- | --- |
+| The Work Exchange | Coworking: hot desks, dedicated desks, private offices, boardroom, virtual office | Street Level | Blue |
+| The Creative Exchange | Photography studio, podcast studio, portrait sessions, workshops | Lower Level | Green |
+| The Fashion Exchange | Curated pre-loved fashion store, open to the public; people can sell through it | Lower Level | Pink |
+
+Call the floors **Street Level** and **Lower Level**, never upstairs or downstairs.
+
+Contact: hello@theexchangenoosa.com.au · 07 5448 1935 · Google Business Profile https://maps.app.goo.gl/ZrCDMDpSQFQ7XWkR8
+
+## Typography
+
+- **Headlines:** Playfair Display (Google Fonts).
+- **Everything else:** DM Sans (Google Fonts). Body text, buttons, labels, navigation, captions.
+- No other fonts. Never fake-condense a font with `scaleX` or similar.
+- **Every headline gets tighter letter spacing:** `letter-spacing: -0.035em`. A DM Sans headline uses `-0.02em`, because thin sans letters crowd faster.
+- Two-line headlines sit tight: line-height about 0.94 to 0.98.
+
+### Headline rules
+
+1. **Headline case** for headlines ("Come for the Space."). **Sentence case** for everything else, including buttons, labels, links, captions and body.
+   - Exception Jo set: the card links read "Explore Coworking", "Explore the Studio", "Explore the Shop".
+2. **Use "&" instead of "and"** in headlines.
+3. **Two-line headlines:** the first line is standard, the second line is all italic. Example: "One Community," / *"Three Exchanges"*.
+4. **The home hero is the only headline that alternates** bold and italic phrase by phrase: **Come** *for the* **Space.** / *Stay* **for the** *People.* Don't copy this pattern elsewhere.
+5. **One-line or long statement headlines** can be standard with no italics. For example, the home intro headline is in DM Sans regular, with the key words Work, Create and Shop in each exchange's colour.
+6. **An exchange name as a heading:** "The **Work** Exchange", with the key word in that exchange's dark colour.
+
+## Colour
+
+| Token | Hex | Use |
+| --- | --- | --- |
+| Paper | `#FBFAF7` | Page background |
+| Ink | `#000000` | Main text, dark buttons |
+| Soft | `#4D4A46` | Secondary text |
+| Line | `#D9D5CE` | Hairlines and dividers |
+| Sand | `#E9DCC8` | Small warm accents |
+| Work | `#2F6F86` | Work key words, links, accents |
+| Work tint | `#DFE7EA` | Work panel background |
+| Creative | `#2E5E50` | Creative key words, links, accents |
+| Creative tint | `#DDE6E2` | Creative panel background |
+| Fashion | `#A8487F` | Fashion key words, links, accents |
+| Fashion tint | `#F6E6EF` | Fashion panel background |
+
+- Exchange panels use the **pale tint** as background, with the key word and link in the **dark shade of the same colour** ("green on green"). Never put dark text on the mid-tone colour; it's hard to read.
+- These match the colours already set in the GHL site. Don't invent new brand colours.
+
+## Shape and layout
+
+- **No hard square edges on cards and panels.** Use `border-radius: 24px` and a gap of about 14px between panels, with no heavy black outlines.
+- Buttons are pills (`border-radius: 999px`), at least 48px tall.
+- Content width up to 1360px, side padding `clamp(20px, 4vw, 56px)`.
+- Generous white space between sections (`clamp(72px, 10vw, 140px)`).
+- Avoid: all-caps labels, numbered "01 / 02 / 03" markers unless the content really is a sequence, decorative gradients, identical shadowed cards, and arrows tacked onto link text.
+
+## Photos
+
+- Use Jo's real photos from the GHL media library (The Exchange Noosa sub-account), at full resolution. Serve them through the GHL resizer: `https://images.leadconnectorhq.com/image/f_webp/q_80/r_1400/u_<original file URL>`.
+- Choices Jo has approved:
+  - Home hero: the reception with the Exchange sign.
+  - Work: the bright room with windows and greenery (`office044-1.jpg`), zoomed in 25%.
+  - Creative: the studio light (`p1173575.jpg`).
+  - Fashion: the clothing racks.
+- Never crop faces or heads. Leave only a small gap above a person's head.
+- No stock photos and no AI-generated people.
+- Every image needs real alt text describing what it shows.
+
+## Words
+
+- Use Jo's own copy. If you write new copy, keep it plain and specific, use Australian English, and use real numbers: prices, sizes, minutes to the river or beach.
+- Reviews are real Google reviews, copied word for word with the reviewer's name. Never write or edit a review. Long reviews cut to 5 lines with a "Read more" button.
+- The free trial offer is **your first day is free**.
+- Booking and free-trial buttons link to the existing GHL booking pages. Keep those links working.
+
+## SEO, GEO and AEO: non-negotiable
+
+- **Every page is finished HTML.** Never load a page's words in with JavaScript; AI crawlers can't see them. The `loader.js` method is only for pages that don't need to rank, such as legal pages.
+- **Never change the URL of a live page.** If a page has to go, add a 301 redirect to its closest match.
+- Each page has: one H1, a unique title and meta description, a canonical tag pointing to `https://www.theexchangenoosa.com.au/<path>`, and structured data where it applies. Use LocalBusiness from the shared listing, plus FAQPage and Offer.
+- Previews on github.io carry `<meta name="robots" content="noindex, nofollow">`. Remove it only on the live site.
+- Keep Google Tag Manager (GTM-TX3QXKF6), GA4 (G-5DLDR0P31R) and the Meta pixel (4468678450068342) on every live page.
+- Don't block AI crawlers (GPTBot, ClaudeBot, PerplexityBot) in robots.txt or in hosting settings.
+- The full audit and migration plan is in Jo's doc "Exchange website rebuild: audit and SEO plan".
+
+## Quality bar
+
+- Check every page on desktop (1440px) and phone (390px) before calling it done: no sideways scrolling, nothing cut off, visible keyboard focus, and motion that respects reduced-motion settings.
+- Take screenshots and look at them. Don't assume it looks right.
+
+## Working with Jo
+
+- Jo approves every page before anything goes live. Show her the change first: a preview link or a screenshot.
+- When she has a choice to make, give her 2 or 3 options with a one-line reason for each, and your recommendation.
+- Plain English and short answers. No jargon in messages to her.
+- Group small edits into one commit where possible. GitHub Pages queues every push, and lots of quick pushes delay the preview.
+- End commit messages with a short plain description of what changed.
