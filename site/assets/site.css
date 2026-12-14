@@ -22,7 +22,8 @@ a{color:inherit}
 /* Header */
 .top{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:32px;height:76px}
-.logo img{height:30px;width:auto}
+.logo{flex-shrink:0}
+.logo img{height:30px;width:auto;max-width:none}
 .nav{display:flex;gap:28px;margin-left:auto;font-size:16px;font-weight:500}
 .nav a{text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
 .nav a:hover{border-color:currentColor}
@@ -152,6 +153,14 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .foot .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
 .foot a{text-decoration:none}.foot a:hover{text-decoration:underline}
 
+/* Tablet: menu button instead of the full nav, so links never wrap */
+.nav a{white-space:nowrap}
+@media (max-width:1080px){
+  .nav{display:none}
+  .menu-btn{display:block}
+  .top.open .nav{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:var(--paper);padding:16px var(--pad) 24px;gap:8px;border-bottom:1px solid var(--line);font-size:20px}
+  .top .btn{margin-left:24px}
+}
 /* Phone */
 @media (max-width:900px){
   .nav,.top .btn{display:none}
