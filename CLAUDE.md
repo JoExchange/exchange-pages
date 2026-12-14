@@ -28,8 +28,8 @@ Contact: hello@theexchangenoosa.com.au · 07 5448 1935 · Google Business Profil
 
 ### Headline rules
 
-1. **Headline case** for headlines ("Come for the Space."). **Sentence case** for everything else, including buttons, labels, links, captions and body.
-   - Exception Jo set: the card links read "Explore Coworking", "Explore the Studio", "Explore the Shop".
+1. **Headline case** for headlines ("Come for the Space.") **and for every button** ("Locals Free Trial Day", "Get Directions", "See What's Inside"). **Sentence case** for everything else: labels, plain text links, captions and body.
+   - Card links also use headline case: "Explore Coworking", "Explore the Studio", "Explore the Shop".
 2. **Use "&" instead of "and"** in headlines.
 3. **Two-line headlines:** the first line is standard, the second line is all italic. Example: "One Community," / *"Three Exchanges"*.
 4. **The home hero is the only headline that alternates** bold and italic phrase by phrase: **Come** *for the* **Space.** / *Stay* **for the** *People.* Don't copy this pattern elsewhere.
@@ -63,6 +63,14 @@ Contact: hello@theexchangenoosa.com.au · 07 5448 1935 · Google Business Profil
 - Buttons are pills (`border-radius: 999px`), at least 48px tall.
 - Content width up to 1360px, side padding `clamp(20px, 4vw, 56px)`.
 - Generous white space between sections (`clamp(72px, 10vw, 140px)`).
+- Floor labels read **"Street Level – Coworking & Offices"** and **"Lower Level – Studio & Shop"** (second half in soft grey).
+- Two-column text blocks on desktop are justified on both edges (`text-align: justify; hyphens: auto`) from 901px up, left-aligned on phones.
+- Short lists of facts (address, parking, distances) sit in neat left-aligned columns, never spread with `space-between`.
+- **Photo bands:** a pale tint band (for example the Work tint trial band) has the copy and buttons stacked on the left and a 24px-rounded photo on the right; on phones the photo goes underneath.
+- **"Come & Say Hi" visit card:** a warm sand card (`#F4EEE4`, 24px radius) with Jo's latte photo (TE008) on the left; headline, a two-line welcome, address, phone, email, three small white hours cards (each exchange name in its colour) and two buttons on the right. Every page ends with it, just above the footer.
+- **Footer:** slim, like Bricks & More. Soft grey panel (`#F3F1EC`) with 40px rounded top corners, 14px text, four blocks (logo and one-sentence description, Opening Hours, Explore, Come & Say Hi contact) and a 13px legal row with © line, Privacy, Membership terms, Hanger rental terms and "Also by Jo Yates: Bricks & More, seller's advocacy in Noosa".
+- **Opening hours** are written short: "Tue to Thu 9am–4pm" (en dash, no spaces), one day group per line.
+- **FAQ sections** use click-to-open questions with FAQPage schema. In review previews they can be set open so Jo can read them; never open on the live site.
 - Avoid: all-caps labels, numbered "01 / 02 / 03" markers unless the content really is a sequence, decorative gradients, identical shadowed cards, and arrows tacked onto link text.
 
 ## Photos
@@ -77,6 +85,8 @@ Contact: hello@theexchangenoosa.com.au · 07 5448 1935 · Google Business Profil
 - Use full-resolution files. Convert iPhone HEIC files to JPG or WebP, at most 1600px wide, before adding them to the site. GHL images can be served through the GHL resizer: `https://images.leadconnectorhq.com/image/f_webp/q_80/r_1400/u_<original file URL>`.
 - Choices Jo has approved:
   - Home hero: the reception with the Exchange sign.
+  - Free trial band: the desks with white drawers in front of the green and pink feature wall ("Office048 Edited" in GHL media), cropped in on the desks.
+  - "Come & Say Hi" card: the latte in the mint cup held in two hands ("a TE008.jpg", Drive folder 1zBrxlSkJZIMSIrLlgpoXF2q1FLeCfWvQ).
   - Work: the bright room with windows and greenery (`office044-1.jpg`), zoomed in 25%.
   - Creative: the studio light (`p1173575.jpg`).
   - Fashion: the clothing racks.
@@ -88,7 +98,10 @@ Contact: hello@theexchangenoosa.com.au · 07 5448 1935 · Google Business Profil
 
 - Use Jo's own copy. If you write new copy, keep it plain and specific, use Australian English, and use real numbers: prices, sizes, minutes to the river or beach.
 - Reviews are real Google reviews, copied word for word with the reviewer's name. Never write or edit a review. Long reviews cut to 5 lines with a "Read more" button.
-- The free trial offer is **your first day is free**.
+- The free trial offer is **your first day is free, for Noosa locals only**. Jo doesn't give free days to holiday makers. Every mention of the free day says locals (headline "Noosa Local? Your First Day Is Free."). Visitors are offered a $45 day pass or $129 week pass with a "Book a desk" link.
+- Free day buttons: "Locals Free Trial Day" in the header and phone sticky bar, "Locals: Book a Free Day" in page sections.
+- Distances: **5 minutes to the river, 15 minutes to the beach.** Use these everywhere.
+- Lines Jo has approved: "Three Exchanges, One Community" (building section), "Work on the street level. / Create and shop on the lower level. / Same people, great community.", "Like working from home, but better." (Work panel).
 - Booking and free-trial buttons link to the existing GHL booking pages. Keep those links working.
 
 ## SEO, GEO and AEO: non-negotiable
