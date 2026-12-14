@@ -67,7 +67,7 @@ GHL may hold more pages that are not in the sitemap: list them from GHL before l
 5. Price mismatches between visible text and schema on the portrait page (on-location family $895 vs $850; photo packages $1,345/$1,545 vs $1,300/$1,500 vs "$550/$750 top-up"). Jo to confirm.
 6. /archive-portrait-packages and /thank-you are indexed, carry an old photographer's name in the title, and link to a mobile number.
 7. Contact page schema gives the Fashion Exchange the wrong days and hours.
-8. Distances differ between pages (river 5 or 10 minutes, beach 10 or 15 minutes). Jo to confirm one set.
+8. Distances differ between pages. Jo confirmed 14 Dec: 5 minutes to the river, 15 minutes to the beach. Use these everywhere.
 9. Pricelist page H1 repeats the home page hero.
 10. Typo "Janurary" on the Fashion Exchange page.
 
@@ -82,7 +82,7 @@ GHL may hold more pages that are not in the sitemap: list them from GHL before l
 | /creative-exchange/pricelist-961859, /creative-exchange/studio-rate-card | 301 to /creative-exchange/studio-hire | keep the redirects |
 | /creative-exchange/pregnancy-and-newborn-photoshoot | 404 | 301 to /creative-exchange/portrait-photography |
 | /booking-confirmed | 200, noindex (trial thank-you) | keep, noindex |
-| /halloween-hendry | 200, no title | ask Jo |
+| /halloween-hendry | 200, no title | one-off event page (Jo, 14 Dec): drop it, 301 to / |
 | /join/virtual-office | 200, indexed | keep and rebuild |
 
 ## Google Search Console, last 6 months (18 Jul to 11 Dec 2026)
