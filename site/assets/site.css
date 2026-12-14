@@ -153,14 +153,10 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .foot .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
 .foot a{text-decoration:none}.foot a:hover{text-decoration:underline}
 
-/* Tablet: menu button instead of the full nav, so links never wrap */
+/* Laptop and tablet: keep the full menu on one line by tightening it */
 .nav a{white-space:nowrap}
-@media (max-width:1080px){
-  .nav{display:none}
-  .menu-btn{display:block}
-  .top.open .nav{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:var(--paper);padding:16px var(--pad) 24px;gap:8px;border-bottom:1px solid var(--line);font-size:20px}
-  .top .btn{margin-left:24px}
-}
+@media (max-width:1180px){.nav{gap:18px;font-size:15px}.nav .the{display:none}.top .btn{padding-left:18px;padding-right:18px}}
+@media (max-width:1000px){.nav{gap:14px;font-size:14px}.top .wrap{gap:16px}}
 /* Phone */
 @media (max-width:900px){
   .nav,.top .btn{display:none}
