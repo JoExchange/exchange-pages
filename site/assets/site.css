@@ -372,3 +372,10 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .legal-doc table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
 .legal-doc th,.legal-doc td{text-align:left;padding:8px 10px 8px 0;border-top:1px solid var(--line);vertical-align:top}
 @media (max-width:560px){.legal-doc dl{grid-template-columns:1fr;gap:2px}.legal-doc dd{margin-bottom:10px}}
+.trail{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;counter-reset:t}
+.trail li{counter-increment:t;background:var(--tint);border-radius:24px;padding:22px 24px 22px 72px;position:relative;display:flex;flex-direction:column;gap:4px}
+.trail li::before{content:counter(t);position:absolute;left:24px;top:22px;width:32px;height:32px;border-radius:50%;background:#fff;display:grid;place-items:center;font-weight:600;font-size:14px;color:var(--acc)}
+.trail b{font:700 21px/1.15 var(--serif);letter-spacing:-.035em}
+.trail span{color:var(--soft);font-size:15px}.trail .addr{font-size:14px}
+.trail a{font-size:14px;margin-top:6px;color:var(--ink)}
+@media (max-width:760px){.trail{grid-template-columns:1fr}}
