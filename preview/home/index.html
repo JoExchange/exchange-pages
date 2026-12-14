@@ -160,7 +160,6 @@ h1,h2,h3{letter-spacing:-.035em!important}
 /* Footer */
 .foot{border-top:2px solid var(--ink);padding:36px 0 44px;font-size:15px;color:var(--soft)}
 .foot .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:center}
-.foot nav{display:flex;flex-wrap:wrap;gap:8px 24px}
 .foot a{text-decoration:none}.foot a:hover{text-decoration:underline}
 
 /* Phone */
@@ -215,19 +214,21 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .qs summary::after{content:"+";font-weight:400;font-size:26px;line-height:1;color:var(--soft);flex:none}
 .qs details[open] summary::after{content:"\2212"}
 .qs details p{margin:0 0 24px;max-width:64ch;color:var(--soft)}
-.foot{border-top:0;background:#F3F1EC;padding:56px 0 28px;color:var(--soft)}
-.foot .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr));gap:28px 40px;align-items:start}
-.foot .wrap>div,.foot nav{display:flex;flex-direction:column;gap:8px}
-.foot b{color:var(--ink);font-weight:600;margin-bottom:4px}
-.foot-brand p{margin:0;max-width:38ch}
-.foot .legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;margin-top:44px;padding-top:20px;border-top:1px solid var(--line);font-size:14px}
+.foot{border-top:0;background:#F3F1EC;border-radius:40px 40px 0 0;padding:44px 0 26px;margin-top:clamp(56px,8vw,112px);color:var(--soft)}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.2fr) minmax(0,.9fr) minmax(0,1.1fr);gap:36px;align-items:start}
+.foot img{width:120px;height:auto;margin-bottom:12px}
+.foot p{font-size:14px;line-height:1.6;margin:0 0 6px;max-width:none}
+.foot h3{font:600 14px var(--sans);letter-spacing:0;margin:0 0 10px;color:var(--ink)}
+.foot a{text-decoration:none;overflow-wrap:anywhere}.foot a:hover{text-decoration:underline}
+.foot .kw-w{color:var(--work);font-weight:600}.foot .kw-c{color:var(--creative);font-weight:600}.foot .kw-f{color:var(--fashion);font-weight:600}
+.foot .legal{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;border-top:1px solid var(--line);padding-top:16px;margin:4px 0 0;font-size:13px}
 .foot .legal a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){.foot .wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}.foot .foot-brand{grid-column:1/-1}}
+@media(max-width:520px){.foot .wrap>div:last-of-type{grid-column:1/-1}.foot .wrap>div:nth-of-type(2){grid-column:1/-1}}
 .sticky{display:none}
 @media (max-width:1100px){.facts ul{grid-template-columns:repeat(3,minmax(0,1fr))}.facts li:nth-child(4){padding-left:0;border-left:0}.facts li:nth-child(n+4){border-top:1px solid var(--line)}}
 @media (max-width:900px){
   .faq .wrap{grid-template-columns:1fr}
-  .foot .wrap{grid-template-columns:1fr 1fr}
-  .foot-brand{grid-column:1/-1}
   .facts ul{grid-template-columns:1fr 1fr}
   .facts li,.facts li+li,.facts li:nth-child(4){padding:16px 12px 16px 0;border-left:0;border-top:1px solid var(--line)}
   .facts li:first-child{grid-column:1/-1;border-top:0}
@@ -434,55 +435,36 @@ h1,h2,h3{letter-spacing:-.035em!important}
     </div>
   </section>
 
-  <section class="visit" aria-labelledby="visit-h">
-    <div class="wrap">
-      <h2 id="visit-h">Come &amp; <em>Say Hi.</em></h2>
-      <div>
-        <dl>
-          <dt>Address</dt><dd><a href="https://maps.app.goo.gl/ZrCDMDpSQFQ7XWkR8">29 Rene St, Noosaville QLD 4566</a></dd>
-          <dt>Phone</dt><dd><a href="tel:+61754481935">07 5448 1935</a></dd>
-          <dt>Email</dt><dd><a href="mailto:hello@theexchangenoosa.com.au">hello@theexchangenoosa.com.au</a></dd>
-          <dt>The Work Exchange</dt><dd>Monday to Friday, 8:30am to 5:30pm</dd>
-          <dt>The Creative Exchange</dt><dd>Studios Monday to Friday, 8am to 6:30pm</dd>
-          <dt>The Fashion Exchange</dt><dd>Tuesday to Thursday 9am to 4pm, Friday 9am to 8pm, Saturday 9am to 6pm, Sunday 10am to 4pm</dd>
-        </dl>
-        <a class="btn btn-ink" href="https://api.leadconnectorhq.com/booking/the-exchange/bp/free-trial">Locals: Book a Free Day</a>
-      </div>
-    </div>
-  </section>
 </main>
 
-<footer class="foot">
+<footer class="foot" id="visit">
   <div class="wrap">
     <div class="foot-brand">
-      <b>The Exchange Noosa</b>
-      <p>Noosa's creative hub. Coworking, photography, pre-loved fashion and a community of people who actually want to be here.</p>
+      <img src="../../assets/img/logo.png" alt="The Exchange Noosa" width="120" height="30" loading="lazy">
+      <p>The Exchange Noosa is a creative business hub at 29 Rene St, Noosaville, with coworking and private offices, photography and podcast studios, and pre&#8209;loved fashion under one roof.</p>
     </div>
-    <nav aria-label="The exchanges">
-      <b>Explore</b>
-      <a href="https://www.theexchangenoosa.com.au/work-exchange">The Work Exchange</a>
-      <a href="https://www.theexchangenoosa.com.au/creative-exchange">The Creative Exchange</a>
-      <a href="https://www.theexchangenoosa.com.au/fashion-exchange">The Fashion Exchange</a>
-      <a href="https://www.theexchangenoosa.com.au/work-exchange/pricelist">Coworking prices</a>
-      <a href="https://www.theexchangenoosa.com.au/creative-exchange/studio-hire">Studio hire</a>
+    <div>
+      <h3>Opening Hours</h3>
+      <p><span class="kw-w">The Work Exchange</span><br>Mon to Fri, 8:30am to 5:30pm</p>
+      <p><span class="kw-c">The Creative Exchange</span><br>Studios Mon to Fri, 8am to 6:30pm</p>
+      <p><span class="kw-f">The Fashion Exchange</span><br>Tue to Thu 9am to 4pm, Fri 9am to 8pm,<br>Sat 9am to 6pm, Sun 10am to 4pm</p>
+    </div>
+    <nav aria-label="Explore">
+      <h3>Explore</h3>
+      <p><a href="https://www.theexchangenoosa.com.au/work-exchange">The Work Exchange</a></p>
+      <p><a href="https://www.theexchangenoosa.com.au/creative-exchange">The Creative Exchange</a></p>
+      <p><a href="https://www.theexchangenoosa.com.au/fashion-exchange">The Fashion Exchange</a></p>
+      <p><a href="https://www.theexchangenoosa.com.au/work-exchange/pricelist">Coworking Prices</a></p>
+      <p><a href="https://www.theexchangenoosa.com.au/creative-exchange/studio-hire">Studio Hire</a></p>
     </nav>
     <div>
-      <b>Visit</b>
-      <a href="https://maps.app.goo.gl/ZrCDMDpSQFQ7XWkR8">29 Rene St, Noosaville QLD 4566</a>
-      <a href="tel:+61754481935">07 5448 1935</a>
-      <a href="mailto:hello@theexchangenoosa.com.au">hello@theexchangenoosa.com.au</a>
+      <h3>Come &amp; Say Hi</h3>
+      <p><a href="https://maps.app.goo.gl/ZrCDMDpSQFQ7XWkR8">29 Rene St, Noosaville QLD 4566</a></p>
+      <p><a href="tel:+61754481935">07 5448 1935</a></p>
+      <p><a href="mailto:hello@theexchangenoosa.com.au">hello@theexchangenoosa.com.au</a></p>
+      <p><a href="https://www.instagram.com/theexchangenoosa/">Instagram</a> &middot; <a href="https://www.facebook.com/TheExchangeNoosa/">Facebook</a> &middot; <a href="https://www.theexchangenoosa.com.au/contact-us">Contact</a></p>
     </div>
-    <div>
-      <b>Follow</b>
-      <a href="https://www.instagram.com/theexchangenoosa/">Instagram</a>
-      <a href="https://www.facebook.com/TheExchangeNoosa/">Facebook</a>
-      <a href="https://www.theexchangenoosa.com.au/contact-us">Contact</a>
-    </div>
-  </div>
-  <div class="wrap legal">
-    <span>&copy; 2026 The Exchange Noosa</span>
-    <span><a href="https://www.theexchangenoosa.com.au/creative-exchange/privacy">Privacy</a> &middot; <a href="https://www.theexchangenoosa.com.au/work-exchange-terms">Membership terms</a> &middot; <a href="https://www.theexchangenoosa.com.au/fashion-exchange-terms">Hanger rental terms</a></span>
-    <span>Also by Jo Yates: <a href="https://www.bricksandmore.com.au/">Bricks &amp; More</a>, seller&rsquo;s advocacy in Noosa</span>
+    <p class="legal"><span>&copy; 2026 The Exchange Noosa</span><span><a href="https://www.theexchangenoosa.com.au/creative-exchange/privacy">Privacy</a> &middot; <a href="https://www.theexchangenoosa.com.au/work-exchange-terms">Membership terms</a> &middot; <a href="https://www.theexchangenoosa.com.au/fashion-exchange-terms">Hanger rental terms</a></span><span>Also by Jo Yates: <a href="https://www.bricksandmore.com.au/">Bricks &amp; More</a>, seller&rsquo;s advocacy in Noosa</span></p>
   </div>
 </footer>
 
