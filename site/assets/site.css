@@ -289,6 +289,7 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .card-t{background:var(--tint);border-radius:24px;padding:clamp(22px,2.4vw,32px)}
 .card-t p{margin:0;color:var(--soft);font-size:17px}
+.card-t p.small{font-size:14px;line-height:1.45;margin-top:10px}
 .card-t .price{display:block;font:600 17px/1.35 var(--sans);letter-spacing:0;color:var(--ink);margin:6px 0 10px}
 .card-t .price small{font:400 15px var(--sans);color:var(--soft);letter-spacing:0}
 .card-t ul{margin:12px 0 0;padding-left:18px;color:var(--soft);font-size:16px}
