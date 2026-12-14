@@ -7,19 +7,19 @@ Writes ghl/:
   00-tracking-head.html   Google tag, GTM and Meta pixel. Website settings > Head tracking code (first).
   01-site-head.html       Fonts + the whole design system, scoped under .xn. Website settings > Head tracking code (second).
   paste/<name>.html       The WHOLE page (header, page, footer, phone bar). One Custom Code element per page.
-  head/<name>.html        That page's canonical link, robots and schema. Page settings > Head tracking code.
+  pages.json              Per page: SEO title, description, social image, canonical, robots (for the paste page).
   page-settings.md        Every page: GHL path, SEO title, meta description, social image, index or noindex.
   redirects.md            301 redirects to add in GHL.
 Images: put GHL media URLs in ghl/image-urls.json ({"hero.jpg": "https://assets.cdn.filesafe.space/..."}) and re-run.
 Until then images show as REPLACE-IMAGE-<name>.
 """
-import glob, json, os, re
+import glob, html, json, os, re
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DIST = os.path.join(ROOT, 'dist')
 OUT = os.path.join(ROOT, 'ghl')
 SITE = 'https://www.theexchangenoosa.com.au'
-for d in ('paste', 'head'):
+for d in ('paste',):
     os.makedirs(os.path.join(OUT, d), exist_ok=True)
 for f in glob.glob(os.path.join(OUT, 'paste', '*')) + glob.glob(os.path.join(OUT, 'head', '*')):
     os.remove(f)
@@ -116,6 +116,7 @@ site_js = open(os.path.join(DIST, 'assets', 'site.js')).read().strip()
 trail_js = open(os.path.join(DIST, 'assets', 'trail.js')).read().strip()
 
 rows = []
+pages_json = []
 for f in sorted(glob.glob(os.path.join(DIST, '**', '*.html'), recursive=True)):
     s = open(f).read()
     if 'http-equiv="refresh"' in s or '<main' not in s:
@@ -147,25 +148,26 @@ for f in sorted(glob.glob(os.path.join(DIST, '**', '*.html'), recursive=True)):
             f'<!-- {path} : SECOND code element, BELOW the GHL order form (footer and phone bar). -->\n'
             f'<div class="xn {theme}">\n{bottom}</div>\n')
         body = top + '\n<div id="xn-order"></div>\n'
+    schema = ''.join('<script type="application/ld+json">' + json.dumps(json.loads(imgs(ld)), ensure_ascii=False, separators=(',', ':')) + '</script>\n' for ld in lds)
+    # Schema (JSON-LD) rides inside the page code: Google reads it anywhere on the page, so no per-page head paste.
+    # Canonical and noindex go in the page's SEO panel in GHL (listed in page-settings.md / pages.json).
     open(os.path.join(OUT, 'paste', name + '.html'), 'w').write(
         f'<!-- {path} : the WHOLE page. Paste into ONE Custom Code element in a full-width section. -->\n'
-        f'<div class="xn {theme}">\n{body}</div>\n{scripts}\n')
-    head = f'<!-- {path} : Page settings > Head tracking code -->\n<link rel="canonical" href="{canon}">\n'
-    if robots:
-        head += f'<meta name="robots" content="{robots}">\n'
-    for ld in lds:
-        head += '<script type="application/ld+json">' + json.dumps(json.loads(imgs(ld)), ensure_ascii=False, separators=(',', ':')) + '</script>\n'
-    open(os.path.join(OUT, 'head', name + '.html'), 'w').write(head)
+        f'<div class="xn {theme}">\n{body}</div>\n{scripts}\n{schema}')
+    pages_json.append({'path': path, 'file': name, 'title': html.unescape(title), 'desc': html.unescape(desc),
+                       'img': imgs(og).replace(RESIZE, ''), 'canonical': canon, 'robots': robots or 'index, follow'})
     rows.append((path, name, title, desc, imgs(og).replace(RESIZE, ''), 'noindex' if 'noindex' in robots else 'index'))
 
 order = lambda r: (r[0] != '/', r[0])
 rows.sort(key=order)
 with open(os.path.join(OUT, 'page-settings.md'), 'w') as fh:
     fh.write('# Page settings for The Exchange V2\n\nOne row per page. In GHL: page path, SEO title, meta description, social image, index. '
-             'Paste `paste/<file>.html` into the page and `head/<file>.html` into its Head tracking code.\n\n'
+             'Paste `paste/<file>.html` into the page (it carries the page schema). Canonical and noindex go in the page SEO panel (see pages.json). No per-page head code.\n\n'
              '| GHL path | File | SEO title | Meta description | Social image | Index |\n| --- | --- | --- | --- | --- | --- |\n')
     for r in rows:
         fh.write(f'| `{r[0]}` | `{r[1]}` | ' + ' | '.join(x.replace('|', '/') for x in r[2:]) + ' |\n')
+
+json.dump(sorted(pages_json, key=lambda p: (p['path'] != '/', p['path'])), open(os.path.join(OUT, 'pages.json'), 'w'), ensure_ascii=False, indent=1)
 
 redir = json.load(open(os.path.join(ROOT, 'redirects.json')))
 with open(os.path.join(OUT, 'redirects.md'), 'w') as fh:

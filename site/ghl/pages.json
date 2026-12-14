@@ -1,0 +1,236 @@
+[
+ {
+  "path": "/",
+  "file": "home",
+  "title": "The Exchange Noosaville | Creative Co-Working, Photography & Fashion",
+  "desc": "Discover in Noosaville a creative hub with co-working spaces, photography and podcast studios, and curated pre-loved fashion all under one roof.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df900b61a041353dd/hero.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/book-collection",
+  "file": "book-collection",
+  "title": "Free Clothes Collection in Noosa | The Fashion Exchange",
+  "desc": "Book a free clothes collection in the Noosa area. Donate your pre-loved clothing and help give fashion a second life with The Fashion Exchange.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45bf900b61a0413539d/fashion.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/book-collection",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/booking-confirmed",
+  "file": "booking-confirmed",
+  "title": "Free Trial Booked | The Work Exchange",
+  "desc": "Thank you from The Exchange Noosa, 29 Rene St, Noosaville.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df900b61a041353dd/hero.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/booking-confirmed",
+  "robots": "noindex, follow"
+ },
+ {
+  "path": "/booking-confirmed-creative",
+  "file": "booking-confirmed-creative",
+  "title": "Booking confirmed | The Creative Exchange",
+  "desc": "Thank you from The Exchange Noosa, 29 Rene St, Noosaville.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df900b61a041353dd/hero.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/booking-confirmed-creative",
+  "robots": "noindex, follow"
+ },
+ {
+  "path": "/booking-confirmed-photography",
+  "file": "booking-confirmed-photography",
+  "title": "Booking confirmed | Photography | The Creative Exchange",
+  "desc": "Thank you from The Exchange Noosa, 29 Rene St, Noosaville.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df900b61a041353dd/hero.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/booking-confirmed-photography",
+  "robots": "noindex, follow"
+ },
+ {
+  "path": "/booking-confirmed-work",
+  "file": "booking-confirmed-work",
+  "title": "Booking confirmed | The Work Exchange",
+  "desc": "Thank you from The Exchange Noosa, 29 Rene St, Noosaville.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df900b61a041353dd/hero.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/booking-confirmed-work",
+  "robots": "noindex, follow"
+ },
+ {
+  "path": "/contact-us",
+  "file": "contact-us",
+  "title": "Contact Us - The Exchange Noosa",
+  "desc": "Whether you're after a desk, a studio session, or a place to sell your clothes, we're easy to reach. Call, email, or send a message below and someone will get back to you.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df900b61a041353dd/hero.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/contact-us",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/creative-exchange",
+  "file": "creative-exchange",
+  "title": "Photo & Podcast Studio Hire Noosa, Noosaville | The Creative Exchange",
+  "desc": "Photo studio, podcast studio and event space hire in Noosaville, from $80 an hour. Or book a portrait session with our in-house photographer.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45bf5ee3737d2b84d29/creative.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/creative-exchange",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/creative-exchange/podcast-studio-hire",
+  "file": "creative-exchange--podcast-studio-hire",
+  "title": "Podcast Studio Hire Noosa & Sunshine Coast | The Creative Exchange",
+  "desc": "Video-ready podcast studio in Noosaville on the Sunshine Coast. Hire by the hour or day. Rode PodCaster Pro II, three mics and lighting. Book online.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd46196391cdf19c1fbd5/podcast-2.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/creative-exchange/podcast-studio-hire",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/creative-exchange/portrait-photography",
+  "file": "creative-exchange--portrait-photography",
+  "title": "Portrait & Headshot Photographer Noosa | The Exchange Noosaville",
+  "desc": "Personal branding, headshots, family and maternity photography in Noosaville. In-house photographer, studio or on location. Book online from $450.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45d90e1a6aac9e77960/p-baby.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/creative-exchange/portrait-photography",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/creative-exchange/privacy",
+  "file": "creative-exchange--privacy",
+  "title": "Privacy Policy | The Exchange Noosa",
+  "desc": "How The Exchange Noosa collects, uses and looks after your personal information across The Work Exchange, The Creative Exchange and The Fashion Exchange.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df900b61a041353dd/hero.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/creative-exchange/privacy",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/creative-exchange/studio-hire",
+  "file": "creative-exchange--studio-hire",
+  "title": "Photo Studio Hire Noosa | The Creative Exchange, Noosaville",
+  "desc": "Photo studio hire in Noosaville, plus a podcast studio and event space. From $80 an hour incl GST. Pro lighting and backdrops. Book online.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd461f5ee3737d2b84dcd/studio-lights.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/creative-exchange/studio-hire",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/day-booked",
+  "file": "day-booked",
+  "title": "Day booked | The Work Exchange",
+  "desc": "Thank you from The Exchange Noosa, 29 Rene St, Noosaville.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df900b61a041353dd/hero.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/day-booked",
+  "robots": "noindex, follow"
+ },
+ {
+  "path": "/enquiry-received",
+  "file": "enquiry-received",
+  "title": "Enquiry received | The Exchange Noosa",
+  "desc": "Thank you from The Exchange Noosa, 29 Rene St, Noosaville.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df900b61a041353dd/hero.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/enquiry-received",
+  "robots": "noindex, follow"
+ },
+ {
+  "path": "/enquiry-received-photography",
+  "file": "enquiry-received-photography",
+  "title": "Enquiry received | Photography | The Creative Exchange",
+  "desc": "Thank you from The Exchange Noosa, 29 Rene St, Noosaville.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df900b61a041353dd/hero.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/enquiry-received-photography",
+  "robots": "noindex, follow"
+ },
+ {
+  "path": "/enquiry-thanks",
+  "file": "enquiry-thanks",
+  "title": "Enquiry received | The Exchange Noosa",
+  "desc": "Thank you from The Exchange Noosa, 29 Rene St, Noosaville.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df900b61a041353dd/hero.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/enquiry-thanks",
+  "robots": "noindex, follow"
+ },
+ {
+  "path": "/fashion-exchange",
+  "file": "fashion-exchange",
+  "title": "Thrift & Pre-Loved Fashion Shopping Noosa | The Fashion Exchange",
+  "desc": "Thrift and second hand shopping in Noosa. Curated pre-loved fashion, vintage and designer. 29 Rene St Noosaville. Open Tuesday to Sunday, free parking onsite.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45bf900b61a0413539d/fashion.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/fashion-exchange",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/fashion-exchange-terms",
+  "file": "fashion-exchange-terms",
+  "title": "Hanger Rental Terms | The Fashion Exchange Noosa",
+  "desc": "Terms and conditions for renting hangers and selling your pre-loved clothes at The Fashion Exchange, 29 Rene St, Noosaville.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df900b61a041353dd/hero.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/fashion-exchange-terms",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/fashion-exchange-thrift-trail",
+  "file": "fashion-exchange-thrift-trail",
+  "title": "Noosaville Thrift Trail | Op Shops in Noosa",
+  "desc": "Eleven pre-loved and op shops in Noosaville, one easy loop. A day's thrifting curated by The Fashion Exchange, with coffee stops and opening hours.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45bf900b61a0413539d/fashion.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/fashion-exchange-thrift-trail",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/join/virtual-office",
+  "file": "join--virtual-office",
+  "title": "Virtual Office Noosa | Business Address at The Exchange",
+  "desc": "Use 29 Rene St Noosaville as your business address. Mail held at reception, collect any time. $50 a month plus GST, three month minimum.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd4612c0940f4df67bfff/reception.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/join/virtual-office",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/thank-u-fashion",
+  "file": "thank-u-fashion",
+  "title": "Thank you | The Fashion Exchange",
+  "desc": "Thank you from The Exchange Noosa, 29 Rene St, Noosaville.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df900b61a041353dd/hero.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/thank-u-fashion",
+  "robots": "noindex, follow"
+ },
+ {
+  "path": "/work-exchange",
+  "file": "work-exchange",
+  "title": "Coworking & Private Offices Noosa, Noosaville | The Work Exchange",
+  "desc": "Coworking in Noosaville: hot desks from $45 a day, dedicated desks, a boardroom, and a private office by the half or full day from $45. Try a day free.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df5ee3737d2b84d61/hotdesks.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/work-exchange",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/work-exchange-office",
+  "file": "work-exchange-office",
+  "title": "Private Offices for Rent Noosa, Noosaville | The Work Exchange",
+  "desc": "Seven private lockable offices in Noosaville, $210 to $480 a week plus GST. All leased now: join the waitlist, or book a private office by the day from $45.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df5ee3737d2b84d6d/office.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/work-exchange-office",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/work-exchange-terms",
+  "file": "work-exchange-terms",
+  "title": "Membership Terms & Conditions | The Work Exchange Noosa",
+  "desc": "Membership terms and conditions for coworking, desks, private offices and room hire at The Work Exchange, 29 Rene St, Noosaville.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df900b61a041353dd/hero.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/work-exchange-terms",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/work-exchange/boardroom-hire",
+  "file": "work-exchange--boardroom-hire",
+  "title": "Boardroom & Meeting Room Hire Noosa | The Work Exchange",
+  "desc": "Private boardroom for 6 to 8 people in Noosaville. 65-inch screen, whiteboard, Wi-Fi, tea and coffee. From $50 an hour, GST included. Book online.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45b73a8d4c6dec3cb29/boardroom.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/work-exchange/boardroom-hire",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/work-exchange/pricelist",
+  "file": "work-exchange--pricelist",
+  "title": "Coworking Prices Noosaville | Desks from $45 a Day | The Work Exchange",
+  "desc": "Simple pricing at The Work Exchange, Noosaville: day passes $45, hot desks $129 a week, dedicated desks $119 a week, private offices $210 to $480 a week plus GST.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45df5ee3737d2b84d61/hotdesks.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/work-exchange/pricelist",
+  "robots": "index, follow"
+ }
+]

@@ -19,8 +19,8 @@ The files in this folder are made by `site/build_ghl.py` from the approved previ
 1. Open the page in the builder (the home page is the one called "Home", address /home-legacy, which shows at the main address). Delete all its old sections (and any old header and footer on it).
 2. Add one **full-width section** with one row and one column. Set the padding to 0 on each.
 3. Add a **Custom JS/HTML (Code)** element and paste the whole of `paste/<file>.html`. Save.
-4. Page **Settings > SEO meta data:** title, description and social image from `page-settings.md`.
-5. Page **Settings > Head tracking code:** paste `head/<file>.html` (canonical link, noindex where needed, and the page's schema).
+4. Page **SEO settings:** title, description, social image, canonical URL, and noindex for thank-you pages (all in `pages.json` / the copy-and-paste page).
+5. No per-page head code: the page's schema is already inside its page code.
 6. Click **Save**, then check the page on the preview link on desktop and phone.
 
 Pages from the old site that aren't in the list (old archive pages, /freetrial and so on) stay as they are for now. On launch day they become redirects (see `redirects.md`).
@@ -32,7 +32,7 @@ Pages from the old site that aren't in the list (old archive pages, /freetrial a
 2. On its Order Form page, keep the GHL order form. Remove the other old sections.
 3. **Above** the order form, add a full-width section with a Code element and paste `paste/join--virtual-office.html`.
 4. **Below** the order form, add another one and paste `paste/join--virtual-office--below-order-form.html` (footer).
-5. Page settings: SEO and `head/join--virtual-office.html`, the same as other pages. The "Secure Your Address" button jumps down to the order form.
+5. Page SEO settings the same as other pages. The "Secure Your Address" button jumps down to the order form.
 
 ## Things to know
 

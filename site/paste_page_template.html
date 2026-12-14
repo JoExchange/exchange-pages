@@ -70,8 +70,8 @@ td button{min-height:34px;padding:0 12px;font-size:13px}
 <li>Open the page in the builder and delete its old sections (and any old header and footer on it).</li>
 <li>Add one full-width section, one row, one column. Set padding to 0 on each.</li>
 <li>Add a <b>Custom JS/HTML (Code)</b> element. <b>Copy Page Code</b> and paste it in. Save.</li>
-<li>Page <b>Settings &gt; SEO meta data:</b> copy the title, description and social image below.</li>
-<li>Page <b>Settings &gt; Head tracking code:</b> <b>Copy Head Code</b> and paste it in.</li>
+<li>Page <b>SEO settings:</b> copy in the title, description, social image and canonical URL below. For thank-you pages, set it to noindex.</li>
+<li>Nothing goes in the page's own head code. The page's Google data (schema and FAQs) is already inside the page code.</li>
 <li>Click <b>Save</b>, check the preview on desktop and phone, then tick Done.</li>
 </ol>
 <p style="margin:8px 0 0">The home page is the one called "Home" (address /home-legacy). It shows at the main address.</p>
@@ -103,15 +103,16 @@ D.pages.forEach(function(p,i){
   var vo=!!p.below, c=document.createElement('div');c.className='card';
   var h='<div class="head"><div><p class="path">'+esc(p.path==='/'?'/ (Home page)':p.path)+'</p></div><div style="display:flex;gap:10px;align-items:center"><span class="tag'+(p.index==='noindex'?' no':'')+'">'+(p.index==='noindex'?'Noindex (thank-you page)':'Index')+'</span><label class="chk"><input type="checkbox" data-i="'+i+'"> Done</label></div></div>';
   if(vo){h+='<p style="margin-top:10px"><b>This one is in the funnel "WE - Virtual Office", not the website.</b> In that funnel: Settings &gt; Head tracking code gets the same Site Head Code as Step 1. On the Order Form page keep the GHL order form and remove the other old sections. Put the Above Form code in a full-width Code section above the order form, and the Below Form code in one below it.</p>';
-    h+='<div class="btns"><button data-c="code" data-i="'+i+'">Copy Code Above Form</button><button data-c="below" data-i="'+i+'">Copy Code Below Form</button><button class="line" data-c="head" data-i="'+i+'">Copy Head Code</button><button class="line" data-site="head">Copy Site Head Code</button></div>';}
-  else h+='<div class="btns"><button data-c="code" data-i="'+i+'">Copy Page Code</button><button class="line" data-c="head" data-i="'+i+'">Copy Head Code</button></div>';
+    h+='<div class="btns"><button data-c="code" data-i="'+i+'">Copy Code Above Form</button><button data-c="below" data-i="'+i+'">Copy Code Below Form</button><button class="line" data-site="head">Copy Site Head Code</button></div>';}
+  else h+='<div class="btns"><button data-c="code" data-i="'+i+'">Copy Page Code</button></div>';
   h+='<dl><dt>SEO title</dt><dd>'+esc(p.title)+'</dd><button class="line" data-c="title" data-i="'+i+'">Copy</button>'+
      '<dt>Description</dt><dd>'+esc(p.desc)+'</dd><button class="line" data-c="desc" data-i="'+i+'">Copy</button>'+
+     '<dt>Canonical URL</dt><dd style="font-size:13px">'+esc(p.canonical)+'</dd><button class="line" data-c="canonical" data-i="'+i+'">Copy</button>'+
      '<dt>Social image</dt><dd style="font-size:13px">'+esc(p.img)+'</dd><button class="line" data-c="img" data-i="'+i+'">Copy</button></dl>';
   c.innerHTML=h;box.appendChild(c);
   if(store[p.file]){c.classList.add('done');c.querySelector('input').checked=true}
 });
-var names={code:'Page code',below:'Below-form code',head:'Head code',title:'Title',desc:'Description',img:'Image link'};
+var names={code:'Page code',below:'Below-form code',canonical:'Canonical URL',title:'Title',desc:'Description',img:'Image link'};
 document.addEventListener('click',function(e){
   var b=e.target.closest('button');if(!b)return;
   if(b.dataset.site){copy(D.site[b.dataset.site],b,b.dataset.site==='head'?'Site head code':'Body code');return}

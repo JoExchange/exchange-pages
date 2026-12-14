@@ -1,6 +1,6 @@
 # Page settings for The Exchange V2
 
-One row per page. In GHL: page path, SEO title, meta description, social image, index. Paste `paste/<file>.html` into the page and `head/<file>.html` into its Head tracking code.
+One row per page. In GHL: page path, SEO title, meta description, social image, index. Paste `paste/<file>.html` into the page (it carries the page schema). Canonical and noindex go in the page SEO panel (see pages.json). No per-page head code.
 
 | GHL path | File | SEO title | Meta description | Social image | Index |
 | --- | --- | --- | --- | --- | --- |
