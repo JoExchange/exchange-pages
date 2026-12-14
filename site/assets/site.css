@@ -195,7 +195,7 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .trial p{margin:0;max-width:52ch;color:var(--soft)}
 .trial p.visitor{margin-top:14px;font-size:16px}
 .trial p.visitor a{color:var(--work);font-weight:600}
-.trial-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:28px}
+.trial-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:28px}
 .btn-work{background:var(--work);color:#fff}
 .btn-work:hover{background:var(--ink)}
 .trial .tel{font-weight:600;color:var(--work)}
@@ -414,3 +414,5 @@ h1,h2,h3{letter-spacing:-.035em!important}
 /* Hero buttons stay side by side on laptops and tablets */
 @media (max-width:1180px) and (min-width:901px){.phero .ctas{gap:8px}.phero .ctas .btn{padding-left:14px;padding-right:14px;font-size:14px}}
 @media (min-width:901px){.sec-head>p{padding-top:.55em}}
+.btn-line-work{border:1.5px solid var(--work);color:var(--work);background:transparent}
+.btn-line-work:hover{background:var(--work);color:#fff}
