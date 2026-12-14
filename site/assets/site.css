@@ -270,7 +270,7 @@ h1,h2,h3{letter-spacing:-.035em!important}
 
 /* generic section */
 .sec{padding:clamp(64px,9vw,128px) 0 0}
-.sec-head{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,80px);align-items:end;margin-bottom:clamp(28px,3vw,44px)}
+.sec-head{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,80px);align-items:start;margin-bottom:clamp(28px,3vw,44px)}
 .sec h2{font-family:var(--serif);font-weight:700;font-size:clamp(36px,4.6vw,68px);line-height:.96;letter-spacing:-.035em;margin:0}
 .sec h2 em{display:block;font-style:italic;font-weight:500;color:var(--acc)}
 .sec-head p{margin:0;color:var(--soft);max-width:58ch}
@@ -289,8 +289,8 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .card-t{background:var(--tint);border-radius:24px;padding:clamp(22px,2.4vw,32px)}
 .card-t p{margin:0;color:var(--soft);font-size:17px}
-.card-t .price{display:block;font:700 clamp(30px,3vw,40px)/1 var(--serif);letter-spacing:-.035em;color:var(--ink);margin:4px 0 10px}
-.card-t .price small{font:500 15px var(--sans);color:var(--soft);letter-spacing:0}
+.card-t .price{display:block;font:600 17px/1.35 var(--sans);letter-spacing:0;color:var(--ink);margin:6px 0 10px}
+.card-t .price small{font:400 15px var(--sans);color:var(--soft);letter-spacing:0}
 .card-t ul{margin:12px 0 0;padding-left:18px;color:var(--soft);font-size:16px}
 .card-t .btn{margin-top:18px}
 .card-t.dark{background:var(--ink);color:#fff}.card-t.dark p,.card-t.dark ul,.card-t.dark .price small{color:#d8d3cc}.card-t.dark .price{color:#fff}
@@ -413,3 +413,4 @@ h1,h2,h3{letter-spacing:-.035em!important}
 @media (max-width:760px){.oss-map{height:340px}.oss-summary{margin-left:0;flex-basis:100%}}
 /* Hero buttons stay side by side on laptops and tablets */
 @media (max-width:1180px) and (min-width:901px){.phero .ctas{gap:8px}.phero .ctas .btn{padding-left:14px;padding-right:14px;font-size:14px}}
+@media (min-width:901px){.sec-head>p{padding-top:.55em}}
