@@ -416,3 +416,7 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .btn-line-work{border:1.5px solid var(--work);color:var(--work);background:transparent}
 .btn-line-work:hover{background:var(--work);color:#fff}
 .cards2{grid-template-columns:repeat(2,minmax(0,1fr))}@media (max-width:760px){.cards2{grid-template-columns:1fr}}
+/* Call buttons: always a button that dials */
+.btn-line-acc{border:1.5px solid var(--acc);color:var(--acc);background:transparent}
+.btn-line-acc:hover{background:var(--acc);color:#fff}
+.t-fashion .btn-line-acc{border-color:var(--ink);color:var(--ink)}.t-fashion .btn-line-acc:hover{background:var(--ink);color:#fff}
