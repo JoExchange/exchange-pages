@@ -343,3 +343,8 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .band h2+.prose{margin-top:18px}
 .band.split{align-items:start}
 .sec:has(+.trial){padding-bottom:clamp(72px,10vw,140px)}
+.card-t ul.mini{list-style:none;margin:12px 0 0;padding:0;font-size:15px;line-height:1.5;color:var(--soft)}
+.card-t ul.mini li{padding:6px 0;border-top:1px solid rgba(35,31,32,.08)}
+.card-t ul.mini li:first-child{border-top:0}
+@media (max-width:640px){.cards.cards4:has(.btn){grid-template-columns:1fr}}
+.card-t{display:flex;flex-direction:column}.card-t>p:last-child:has(.btn){margin-top:auto;padding-top:12px}
