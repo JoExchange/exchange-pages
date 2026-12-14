@@ -64,6 +64,7 @@ def esc(t):
 
 
 def strip_tags(t):
+    t = re.sub(r'<br\s*/?>', '. ', t)
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', t))).strip()
 
 
