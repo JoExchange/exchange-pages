@@ -416,3 +416,4 @@ h1,h2,h3{letter-spacing:-.035em!important}
 @media (min-width:901px){.sec-head>p{padding-top:.55em}}
 .btn-line-work{border:1.5px solid var(--work);color:var(--work);background:transparent}
 .btn-line-work:hover{background:var(--work);color:#fff}
+.cards2{grid-template-columns:repeat(2,minmax(0,1fr))}@media (max-width:760px){.cards2{grid-template-columns:1fr}}
