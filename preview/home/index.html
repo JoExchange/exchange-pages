@@ -95,6 +95,8 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .building-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:28px}
 .building-head h2{font-family:var(--serif);font-weight:700;font-size:clamp(40px,5.4vw,80px);line-height:.98;letter-spacing:-.02em;margin:0}
 .building-head p{margin:0;color:var(--soft);max-width:36ch}
+.building-head p.three{max-width:none;text-align:right}
+@media (max-width:900px){.building-head p.three{text-align:left}}
 .house{display:grid;gap:14px}
 .floor-label{display:flex;justify-content:space-between;align-items:center;padding:14px 4px 0;font-size:15px;font-weight:600}
 .floor-label span:last-child{font-weight:500;color:var(--soft)}
@@ -317,7 +319,7 @@ h1,h2,h3{letter-spacing:-.035em!important}
     <div class="wrap">
       <div class="building-head">
         <h2 id="building-h">One Community,<em>Three Exchanges</em></h2>
-        <p>Work on the street level. Create and shop on the lower level. Same people, same coffee.</p>
+        <p class="three">Work on the street level.<br>Create and shop on the lower level.<br>Same people, same coffee.</p>
       </div>
 
       <div class="house">
