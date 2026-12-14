@@ -88,7 +88,8 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .about .body p{margin:0 0 1.1em;max-width:62ch;color:var(--soft)}
 .about .body p:first-child{color:var(--ink);font-size:20px}
 @media (min-width:901px){.about .body p{text-align:justify;hyphens:auto;-webkit-hyphens:auto;max-width:none}}
-.where{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px;margin-top:28px;padding-top:22px;border-top:1px solid var(--line);font-size:16px;font-weight:500}
+.where{display:grid;grid-template-columns:1fr;gap:10px 24px;margin-top:28px;padding-top:22px;border-top:1px solid var(--line);font-size:16px;font-weight:500}
+@media(min-width:560px){.where{grid-template-columns:repeat(2,max-content);column-gap:clamp(32px,6vw,88px)}}
 
 /* The building */
 .building{padding:0 0 clamp(72px,10vw,140px)}
@@ -274,7 +275,7 @@ h1,h2,h3{letter-spacing:-.035em!important}
       <a class="f" href="https://www.theexchangenoosa.com.au/fashion-exchange">The Fashion Exchange</a>
       <a href="https://www.theexchangenoosa.com.au/contact-us">Contact</a>
     </nav>
-    <a class="btn btn-ink" href="https://api.leadconnectorhq.com/booking/the-exchange/bp/free-trial">Free day for locals</a>
+    <a class="btn btn-ink" href="https://api.leadconnectorhq.com/booking/the-exchange/bp/free-trial">Locals Free Trial Day</a>
   </div>
 </header>
 
@@ -486,7 +487,7 @@ h1,h2,h3{letter-spacing:-.035em!important}
 </footer>
 
 <div class="sticky" aria-label="Quick actions">
-  <a class="btn btn-work" href="https://api.leadconnectorhq.com/booking/the-exchange/bp/free-trial">Free day for locals</a>
+  <a class="btn btn-work" href="https://api.leadconnectorhq.com/booking/the-exchange/bp/free-trial">Locals Free Trial Day</a>
   <a class="btn btn-line-ink" href="tel:+61754481935">Call</a>
 </div>
 
