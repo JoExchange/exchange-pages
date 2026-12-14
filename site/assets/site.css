@@ -362,10 +362,9 @@ h1,h2,h3{letter-spacing:-.035em!important}
 /* white on web pink is below AA contrast, so Fashion buttons are ink */
 .t-fashion .btn-acc{background:var(--ink);color:#fff}
 .clist{list-style:none;margin:0;padding:0;background:var(--tint);border-radius:24px;padding:clamp(20px,3vw,36px)}
-.clist li{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid rgba(35,31,32,.1);font-size:16px}
+.clist li{display:flex;flex-direction:column;gap:2px;padding:14px 0;border-top:1px solid rgba(35,31,32,.1);font-size:16px;line-height:1.45;overflow-wrap:anywhere}
 .clist li:first-child{border-top:0}
-.clist b{font-weight:600}
-@media (max-width:560px){.clist li{grid-template-columns:1fr;gap:2px}}
+.clist b{font-weight:600;font-size:14px;color:var(--soft)}
 .sec.legal{padding-top:clamp(28px,4vw,56px)}
 .legal-doc h1{font:700 clamp(40px,5vw,64px)/.96 var(--serif);letter-spacing:-.035em;margin:6px 0 18px}
 .legal-doc .xp-eyebrow{color:var(--acc);font-weight:600;font-size:15px;margin:0}
