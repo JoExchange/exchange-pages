@@ -71,6 +71,9 @@ Contact: hello@theexchangenoosa.com.au · 07 5448 1935 · Google Business Profil
 - **Footer:** slim, like Bricks & More. Soft grey panel (`#F3F1EC`) with 40px rounded top corners, 14px text, four blocks (logo and one-sentence description, Opening Hours, Explore, Come & Say Hi contact) and a 13px legal row with © line, Privacy, Membership terms, Hanger rental terms and "Also by Jo Yates: Bricks & More, seller's advocacy in Noosa".
 - **Opening hours** are written short: "Tue to Thu 9am–4pm" (en dash, no spaces), one day group per line.
 - **FAQ sections** use click-to-open questions with FAQPage schema. In review previews they can be set open so Jo can read them; never open on the live site.
+- **Cards:** only the card title is in Playfair. Prices and everything else on a card are DM Sans body text, never bigger than the title.
+- **Section intros:** text beside a headline lines up with the top of the headline, never sitting higher than it.
+- **Hero buttons:** on the Work page the two buttons sit side by side: "Locals: Book a Free Day" and "Visiting Noosa? Book a Desk" (same colour).
 - Avoid: all-caps labels, numbered "01 / 02 / 03" markers unless the content really is a sequence, decorative gradients, identical shadowed cards, and arrows tacked onto link text.
 
 ## Photos
