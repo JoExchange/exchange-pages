@@ -137,6 +137,16 @@ for f in sorted(glob.glob(os.path.join(DIST, '**', '*.html'), recursive=True)):
         scripts += '\n<script>' + trail_js + '</script>'
     body = imgs(body)
     body = re.sub(r'\n\s*', '\n', body)
+    if path == '/join/virtual-office':
+        # This page is the GHL order-form page (funnel "WE - Virtual Office"). The code goes ABOVE the native
+        # order form, the footer goes in a second code element BELOW it, and the buy button jumps down to the form.
+        body = body.replace('href="https://www.theexchangenoosa.com.au/join/virtual-office"', 'href="#xn-order"')
+        cut = body.index('</main>') + len('</main>')
+        top, bottom = body[:cut], body[cut:]
+        open(os.path.join(OUT, 'paste', name + '--below-order-form.html'), 'w').write(
+            f'<!-- {path} : SECOND code element, BELOW the GHL order form (footer and phone bar). -->\n'
+            f'<div class="xn {theme}">\n{bottom}</div>\n')
+        body = top + '\n<div id="xn-order"></div>\n'
     open(os.path.join(OUT, 'paste', name + '.html'), 'w').write(
         f'<!-- {path} : the WHOLE page. Paste into ONE Custom Code element in a full-width section. -->\n'
         f'<div class="xn {theme}">\n{body}</div>\n{scripts}\n')
