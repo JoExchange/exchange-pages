@@ -411,3 +411,5 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .trail .oss-empty{padding:22px 24px;grid-column:1/-1}.trail .oss-empty::before{display:none}
 .oss-foot{color:var(--soft);font-size:14px;margin-top:14px}
 @media (max-width:760px){.oss-map{height:340px}.oss-summary{margin-left:0;flex-basis:100%}}
+/* Hero buttons stay side by side on laptops and tablets */
+@media (max-width:1180px) and (min-width:901px){.phero .ctas{gap:8px}.phero .ctas .btn{padding-left:14px;padding-right:14px;font-size:14px}}
