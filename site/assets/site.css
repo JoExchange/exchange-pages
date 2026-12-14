@@ -341,3 +341,5 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .sec + .reviews,.related + .reviews{margin-top:clamp(64px,9vw,128px)}
 .sec ~ .reviews{margin-top:clamp(64px,9vw,128px)}
 .band h2+.prose{margin-top:18px}
+.band.split{align-items:start}
+.sec:has(+.trial){padding-bottom:clamp(72px,10vw,140px)}
