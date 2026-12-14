@@ -28,6 +28,10 @@ LIVE = MODE == 'live'
 # Pages that stay in GHL (checkouts with payment). Until launch they live on the main domain.
 # At launch, point this at the GHL subdomain (e.g. https://book.theexchangenoosa.com.au) and rebuild.
 GHL_BASE = 'https://www.theexchangenoosa.com.au'
+# Thrift Trail widget settings (from Jo's GHL code block, 14 Dec 2026). Live build only:
+# the Maps key is restricted to the website, so it can't work on previews anyway.
+TRAIL_MAPS_KEY = 'AIzaSyA4DCF6kQ7KvROFBRBK8v60UKwkSxAje4g'
+TRAIL_HOURS_URL = 'https://script.google.com/macros/s/AKfycbyf0rKwkH3qMxfTXHKnZrZn3cDUVwHpaWpm69BvIhOxdd1zz_2shoSOmS9wVIps0EHcPA/exec'
 
 def read(p):
     with open(os.path.join(ROOT, p), encoding='utf-8') as f:
@@ -163,6 +167,7 @@ def page_html(meta, body):
     canonical = SITE + (path if path != '/' else '/')
     theme = meta.get('theme', 'home')
     body = body.replace('{{trial}}', PARTS['trial']).replace('{{ghl}}', GHL_BASE)
+    body = body.replace('{{trail_maps_key}}', TRAIL_MAPS_KEY if LIVE else '').replace('{{trail_hours_url}}', TRAIL_HOURS_URL if LIVE else '')
     graph = [BUSINESS]
     if '{{faq}}' in body:
         body = body.replace('{{faq}}', render_faq(meta['faq']))

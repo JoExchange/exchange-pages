@@ -379,3 +379,30 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .trail span{color:var(--soft);font-size:15px}.trail .addr{font-size:14px}
 .trail a{font-size:14px;margin-top:6px;color:var(--ink)}
 @media (max-width:760px){.trail{grid-template-columns:1fr}}
+/* Thrift Trail live widget (assets/trail.js) */
+.oss-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin-bottom:16px}
+.oss-bar label{font-weight:600;font-size:15px}
+.oss-bar select{font:inherit;font-size:15px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;min-height:48px;padding:0 40px 0 18px;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23231F20' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+.oss-modes{display:inline-flex;gap:8px;flex-wrap:wrap}
+.oss-btn{font:inherit;font-size:15px;font-weight:500;min-height:48px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.oss-btn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.oss-btn:focus-visible,.oss-bar select:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.oss-summary{color:var(--soft);font-size:14px;margin-left:auto}
+.oss-map{height:440px;border-radius:24px;overflow:hidden;background:var(--tint);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--soft);padding:16px;margin-bottom:14px}
+#oss-trail:not(.oss-on) .oss-bar,#oss-trail:not(.oss-on) .oss-map{display:none}
+.oss-on .trail li::before{content:attr(data-n)}
+.oss-on .trail li[data-n="1"]::before{background:var(--acc);color:#fff}
+.trail li.off{background:#F3F1EC}.trail li.off::before{background:var(--line)}
+.trail li.off b,.trail li.off span{opacity:.7}
+.trail .oss-badge{align-self:flex-start;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;margin-top:6px;background:#fff}
+.trail .oss-badge.open{color:#005541;background:#DEE9E6}
+.trail .oss-badge.closed{color:var(--soft)}
+.trail .oss-today{color:var(--ink);font-size:15px}
+.trail details{font-size:14px;color:var(--soft)}
+.trail summary{cursor:pointer;min-height:24px}
+.trail table{border-collapse:collapse;margin-top:6px}
+.trail td{padding:2px 14px 2px 0}
+.trail tr.is-today td{color:var(--ink);font-weight:600}
+.trail .oss-empty{padding:22px 24px;grid-column:1/-1}.trail .oss-empty::before{display:none}
+.oss-foot{color:var(--soft);font-size:14px;margin-top:14px}
+@media (max-width:760px){.oss-map{height:340px}.oss-summary{margin-left:0;flex-basis:100%}}

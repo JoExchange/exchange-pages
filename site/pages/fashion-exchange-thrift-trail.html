@@ -155,8 +155,28 @@
         <h2 id="trail-h">Op Shops on<em>the Trail</em></h2>
         <p>Please contact stores directly if you have any questions around opening hours or store specific information. Enjoy the hunt!</p>
       </div>
-      <!-- TRAIL-WIDGET: the live map and Google hours widget from the current GHL page goes here before launch -->
-      <ol class="trail">
+      <div id="oss-trail" data-maps-key="{{trail_maps_key}}" data-hours-url="{{trail_hours_url}}">
+        <div class="oss-bar">
+          <label for="oss-day">Shopping on</label>
+          <select id="oss-day">
+            <option value="today">Today</option>
+            <option value="1">Monday</option>
+            <option value="2">Tuesday</option>
+            <option value="3">Wednesday</option>
+            <option value="4">Thursday</option>
+            <option value="5">Friday</option>
+            <option value="6">Saturday</option>
+            <option value="0">Sunday</option>
+          </select>
+          <span class="oss-modes" role="group" aria-label="How are you getting around?">
+            <button type="button" class="oss-btn" data-mode="DRIVING" aria-pressed="true">Driving</button>
+            <button type="button" class="oss-btn" data-mode="WALKING" aria-pressed="false">Walking</button>
+            <button type="button" class="oss-btn" data-mode="TRANSIT" aria-pressed="false">Bus</button>
+          </span>
+          <span class="oss-summary" id="oss-summary" aria-live="polite"></span>
+        </div>
+        <div class="oss-map" id="oss-map" role="region" aria-label="Map of the thrift trail route"></div>
+      <ol class="trail" id="oss-list">
         <li><b>The Fashion Exchange</b><span>Curated pre-loved fashion and consignment store</span><span class="addr">Lower Level, 29 Rene St, Noosaville QLD 4566</span><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Fashion+Exchange+Lower+Level%2C+29+Rene+St%2C+Noosaville+QLD+4566">Open in Google Maps</a></li>
         <li><b>The Hub Food Outlet &amp; Op Shop</b><span>Op shop and discount food outlet at Noosa Church</span><span class="addr">Noosa Church, 202 Eumundi Noosa Rd, Noosaville QLD 4566</span><a href="https://www.google.com/maps/search/?api=1&amp;query=The+Hub+Food+Outlet+%26+Op+Shop+Noosa+Church%2C+202+Eumundi+Noosa+Rd%2C+Noosaville+QLD+4566">Open in Google Maps</a></li>
         <li><b>El Badi Noosa</b><span>Furniture, homewares and pre-loved clothing</span><span class="addr">Unit 1, 17 Rene St, Noosaville QLD 4566</span><a href="https://www.google.com/maps/search/?api=1&amp;query=El+Badi+Noosa+Unit+1%2C+17+Rene+St%2C+Noosaville+QLD+4566">Open in Google Maps</a></li>
@@ -169,7 +189,10 @@
         <li><b>Lifeline Noosaville</b><span>Lifeline charity op shop: clothing, homewares and books</span><span class="addr">2/5 Gibson Rd, Noosaville QLD 4566</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Lifeline+Noosaville+2%2F5+Gibson+Rd%2C+Noosaville+QLD+4566">Open in Google Maps</a></li>
         <li><b>RSPCA Op Shop</b><span>RSPCA charity op shop: clothing, books, furniture and homewares</span><span class="addr">1/5 Gibson Rd, Noosaville QLD 4566</span><a href="https://www.google.com/maps/search/?api=1&amp;query=RSPCA+Op+Shop+1%2F5+Gibson+Rd%2C+Noosaville+QLD+4566">Open in Google Maps</a></li>
       </ol>
+        <p class="oss-foot" id="oss-foot"></p>
+      </div>
     </div>
   </section>
+  <script src="/assets/trail.js" defer></script>
 
 {{reviews:fashion}}
