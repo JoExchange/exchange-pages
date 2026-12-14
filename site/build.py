@@ -25,6 +25,9 @@ DIST = os.path.join(ROOT, 'dist')
 SITE = 'https://www.theexchangenoosa.com.au'
 MODE = sys.argv[1] if len(sys.argv) > 1 else 'preview'
 LIVE = MODE == 'live'
+# Pages that stay in GHL (checkouts with payment). Until launch they live on the main domain.
+# At launch, point this at the GHL subdomain (e.g. https://book.theexchangenoosa.com.au) and rebuild.
+GHL_BASE = 'https://www.theexchangenoosa.com.au'
 
 def read(p):
     with open(os.path.join(ROOT, p), encoding='utf-8') as f:
@@ -158,7 +161,7 @@ def page_html(meta, body):
     path = meta['path']
     canonical = SITE + (path if path != '/' else '/')
     theme = meta.get('theme', 'home')
-    body = body.replace('{{trial}}', PARTS['trial'])
+    body = body.replace('{{trial}}', PARTS['trial']).replace('{{ghl}}', GHL_BASE)
     graph = [BUSINESS]
     if '{{faq}}' in body:
         body = body.replace('{{faq}}', render_faq(meta['faq']))
