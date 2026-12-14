@@ -361,3 +361,14 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .clist li:first-child{border-top:0}
 .clist b{font-weight:600}
 @media (max-width:560px){.clist li{grid-template-columns:1fr;gap:2px}}
+.sec.legal{padding-top:clamp(28px,4vw,56px)}
+.legal-doc h1{font:700 clamp(40px,5vw,64px)/.96 var(--serif);letter-spacing:-.035em;margin:6px 0 18px}
+.legal-doc .xp-eyebrow{color:var(--acc);font-weight:600;font-size:15px;margin:0}
+.legal-doc .xp-meta,.legal-doc .xp-updated{font-size:15px}
+.legal-doc .xp-lead{font-size:19px;color:var(--ink)}
+.legal-doc dl{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:8px 20px;margin:12px 0}
+.legal-doc dt{font-weight:600}
+.legal-doc dd{margin:0;color:var(--soft)}
+.legal-doc table{width:100%;border-collapse:collapse;font-size:15px;margin:12px 0}
+.legal-doc th,.legal-doc td{text-align:left;padding:8px 10px 8px 0;border-top:1px solid var(--line);vertical-align:top}
+@media (max-width:560px){.legal-doc dl{grid-template-columns:1fr;gap:2px}.legal-doc dd{margin-bottom:10px}}
