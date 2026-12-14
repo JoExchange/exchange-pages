@@ -100,6 +100,7 @@ Contact: hello@theexchangenoosa.com.au · 07 5448 1935 · Google Business Profil
 ## Words
 
 - **Never use em dashes (—) anywhere**, in copy, FAQs, schema or alt text. Use a full stop, comma or colon instead. (En dashes stay only in time and number ranges like 9am–4pm and the floor labels.)
+- **Studios are "sound treated", never "soundproofed"** (and no hyphen: "sound treated").
 - Use Jo's own copy. If you write new copy, keep it plain and specific, use Australian English, and use real numbers: prices, sizes, minutes to the river or beach.
 - Reviews are real Google reviews, copied word for word with the reviewer's name. Never write or edit a review. Long reviews cut to 5 lines with a "Read more" button.
 - The free trial offer is **your first day is free, for Noosa locals only**. Jo doesn't give free days to holiday makers. Every mention of the free day says locals (headline "Noosa Local? Your First Day Is Free."). Visitors are offered a $45 day pass or $129 week pass with a "Book a desk" link.
