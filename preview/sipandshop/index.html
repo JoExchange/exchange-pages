@@ -97,18 +97,16 @@ h1 em,h2 em{display:block;font-style:italic;font-weight:600}
 
 /* How it works */
 .how{padding:0 0 var(--gap)}
-.how .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-.how .ph{border-radius:24px;overflow:hidden;min-height:520px;background:var(--fashion-tint)}
-.how .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
 .how .card{border:1px solid var(--line);border-radius:24px;padding:clamp(28px,4vw,56px);background:#fff}
 .how h2{font-size:clamp(40px,4.6vw,68px);line-height:.96;margin-bottom:clamp(24px,3vw,36px)}
-.steps{list-style:none;margin:0;padding:0;display:grid;gap:24px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px}
 .steps li{padding-top:20px;border-top:1px solid var(--line)}
 .steps h3{font-family:var(--sans);font-weight:600;font-size:21px;letter-spacing:-.02em;margin:0 0 6px}
 .steps p{margin:0;color:var(--soft)}
-.short{margin:28px 0 0;padding:18px 22px;border-radius:18px;background:var(--fashion-tint);font-size:17px}
+.how .foot-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;margin-top:32px}
+.short{margin:0;padding:18px 22px;border-radius:18px;background:var(--fashion-tint);font-size:17px}
 .short a{color:var(--fashion);font-weight:600}
-.how .btn{margin-top:28px}
+
 
 /* Reviews */
 .reviews{background:var(--ink);color:#fff;padding:clamp(64px,8vw,112px) 0}
@@ -163,8 +161,8 @@ h1 em,h2 em{display:block;font-style:italic;font-weight:600}
   .nav,.top .btn{display:none}
   .menu-btn{display:block}
   .top.open .nav{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:var(--paper);padding:16px var(--pad) 24px;gap:8px;border-bottom:1px solid var(--line);font-size:20px}
-  .intro .wrap,.how .wrap,.faq .wrap,.visit .panel{grid-template-columns:1fr}
-  .how .ph{min-height:0;aspect-ratio:4/3}
+  .intro .wrap,.faq .wrap,.visit .panel{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
   .hero{min-height:80vh}
   .hero::after{background:linear-gradient(180deg,rgba(0,0,0,.05) 10%,rgba(0,0,0,.6) 42%,rgba(0,0,0,.84) 100%)}
   .bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px var(--pad) calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line);gap:10px;transform:translateY(110%);transition:transform .25s}
@@ -279,11 +277,10 @@ h1 em,h2 em{display:block;font-style:italic;font-weight:600}
           <li><h3>Bring your people</h3><p>Groups of 4 to 12. BYO drinks and snacks.</p></li>
           <li><h3>Shop the store to yourselves</h3><p>Two hours, no other shoppers. Pay for what you love at the counter.</p></li>
         </ol>
+        <div class="foot-row">
         <p class="short">Want a night inside the next 48 hours? Ring us on <a href="tel:+61754481935">07 5448 1935</a> and we'll sort it.</p>
         <a class="btn btn-ink" href="https://api.leadconnectorhq.com/booking/the-exchange/sv/6aed1d229657419b2fd2b819">Book your night</a>
-      </div>
-      <div class="ph">
-        <img src="https://images.leadconnectorhq.com/image/f_webp/q_80/r_1400/u_https://files.leadconnectorhq.com/file/6b1fd45bf900b61a0413539d/fashion.jpg" alt="A rail of colourful pre-loved tops and dresses under a trailing plant at The Fashion Exchange" loading="lazy">
+        </div>
       </div>
     </div>
   </section>
