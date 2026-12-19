@@ -106,6 +106,9 @@ def render_reviews(arm, meta):
     picks = [r for r in REVIEWS if arm == 'all' or r['arm'] == arm]
     if arm != 'all' and len(picks) < 3:
         picks += [r for r in REVIEWS if r not in picks][: 3 - len(picks)]
+    if meta.get('reviews_first'):
+        key = meta['reviews_first'].lower()
+        picks.sort(key=lambda r: key not in r['text'].lower())
     head = meta.get('reviews_heading', 'Why You&rsquo;ll <em>Love Us</em>')
     out = ['  <section class="reviews" aria-labelledby="reviews-h">',
            '    <div class="wrap reviews-head">',
