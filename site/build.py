@@ -190,6 +190,12 @@ def page_html(meta, body):
     preload = ''
     if meta.get('preload'):
         preload = '<link rel="preload" as="image" href="%s">\n' % meta['preload']
+    header, sticky = PARTS['header'], PARTS['sticky']
+    if meta.get('cta'):
+        label, href = meta['cta']
+        trial = 'https://api.leadconnectorhq.com/booking/the-exchange/bp/free-trial">Locals Free Trial Day'
+        header = header.replace('btn btn-ink" href="' + trial, 'btn btn-ink" href="%s">%s' % (href, label))
+        sticky = sticky.replace('btn btn-work" href="' + trial, 'btn btn-ink" href="%s">%s' % (href, label))
     head = f'''<!DOCTYPE html>
 <html lang="en-AU">
 <head>
@@ -216,14 +222,14 @@ def page_html(meta, body):
 </head>
 <body class="t-{theme}">
 {TRACK_BODY if LIVE else ''}
-{PARTS['header']}
+{header}
 {nav}
 <main id="main">
 {body.strip()}
 {PARTS['visit'] if not meta.get('no_visit') else ''}
 </main>
 {PARTS['footer']}
-{PARTS['sticky']}
+{sticky}
 <script src="/assets/site.js" defer></script>
 </body>
 </html>
