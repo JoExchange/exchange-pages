@@ -452,3 +452,4 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .ps-align .ps-head{grid-area:head;margin:0}.ps-align .ps-body{grid-area:body}.ps-align .ps-fig{grid-area:fig}
 @media (max-width:900px){.pricesplit.ps-align{grid-template-areas:"head" "body" "fig"}}
 @media (min-width:901px){.ps-align .ps-fig{margin-top:29px}}
+@media (max-width:640px){.cards.cards4{grid-template-columns:1fr}}
