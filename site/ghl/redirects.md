@@ -19,8 +19,8 @@ Website settings > URL redirects (Permanent / 301). Old address on the left.
 | `/freetrial` | `/work-exchange` |
 | `/freetrial-535883` | `/` |
 | `/payment-successful` | `/events` |
-| `/headshots-499042` | `/headshots` |
-| `/personal-branding-624542` | `/personal-branding` |
+| `/headshots-499042` | `/headshots-noosa` |
+| `/personal-branding-624542` | `/personal-branding-noosa` |
 | `/event-space-400625` | `/event-space-hire` |
 | `/content-studio-528959` | `/creative-exchange/content-studio-hire` |
 | `/podcast-studio-970292` | `/creative-exchange/podcast-studio-hire` |

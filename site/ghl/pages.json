@@ -207,12 +207,12 @@
   "robots": "index, follow"
  },
  {
-  "path": "/headshots",
-  "file": "headshots",
+  "path": "/headshots-noosa",
+  "file": "headshots-noosa",
   "title": "Headshot Photographer Noosa | The Exchange Noosa",
   "desc": "Professional and corporate headshots in Noosa. The Mini Express Headshot: thirty minutes in our Noosaville studio, five edited images for LinkedIn, $450.",
   "img": "https://files.leadconnectorhq.com/file/6b29ada19e14be218e4ef618/p-headshot-studio.jpg",
-  "canonical": "https://www.theexchangenoosa.com.au/headshots",
+  "canonical": "https://www.theexchangenoosa.com.au/headshots-noosa",
   "robots": "index, follow"
  },
  {
@@ -234,12 +234,12 @@
   "robots": "index, follow"
  },
  {
-  "path": "/personal-branding",
-  "file": "personal-branding",
+  "path": "/personal-branding-noosa",
+  "file": "personal-branding-noosa",
   "title": "Personal Branding Photography Noosa | The Exchange Noosa",
   "desc": "Personal branding photoshoots in Noosa. Our Noosaville studio, two outfits and ten edited images for your website and socials, $795.",
   "img": "https://files.leadconnectorhq.com/file/6b29ada44175dfc20ac5552e/p-brand-hero.jpg",
-  "canonical": "https://www.theexchangenoosa.com.au/personal-branding",
+  "canonical": "https://www.theexchangenoosa.com.au/personal-branding-noosa",
   "robots": "index, follow"
  },
  {
