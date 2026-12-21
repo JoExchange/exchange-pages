@@ -446,3 +446,7 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .gal.g-lp{columns:auto;display:grid;grid-template-columns:minmax(0,1.875fr) minmax(0,1fr) minmax(0,1fr);gap:14px}
 .gal.g-lp figure{margin:0}
 @media (max-width:900px){.gal.g-lp{grid-template-columns:1fr 1fr;gap:10px}.gal.g-lp figure:first-child{grid-column:1/-1}}
+/* Price split variant: photo top lines up with the first paragraph, not the heading */
+.pricesplit.ps-align{grid-template-areas:"head ." "body fig";row-gap:18px}
+.ps-align .ps-head{grid-area:head;margin:0}.ps-align .ps-body{grid-area:body}.ps-align .ps-fig{grid-area:fig}
+@media (max-width:900px){.pricesplit.ps-align{grid-template-areas:"head" "body" "fig"}}
