@@ -267,6 +267,7 @@ h1,h2,h3{letter-spacing:-.035em!important}
 .phero figure img{width:100%;height:100%;object-fit:cover}
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
 .pills li{background:var(--tint);color:var(--ink);border-radius:999px;padding:8px 14px;font-size:15px;font-weight:500}
+.pills li a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 
 /* generic section */
 .sec{padding:clamp(64px,9vw,128px) 0 0}
