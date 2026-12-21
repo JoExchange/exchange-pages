@@ -72,10 +72,19 @@
   "robots": "index, follow"
  },
  {
+  "path": "/creative-exchange/content-studio-hire",
+  "file": "creative-exchange--content-studio-hire",
+  "title": "Content Studio Hire Noosa | Photoshoot Studio Rental",
+  "desc": "Hire a content and photoshoot studio in Noosaville from $100 an hour. Godox lights, backdrops, props, a green room and a teleprompter. Bring your crew.",
+  "img": "https://files.leadconnectorhq.com/file/6b29ad989e14be218e4ef4a0/cs-kid.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/creative-exchange/content-studio-hire",
+  "robots": "index, follow"
+ },
+ {
   "path": "/creative-exchange/podcast-studio-hire",
   "file": "creative-exchange--podcast-studio-hire",
   "title": "Podcast Studio Hire Noosa & Sunshine Coast | The Creative Exchange",
-  "desc": "Video-ready podcast studio in Noosaville on the Sunshine Coast. Hire by the hour or day. Rode PodCaster Pro II, three mics and lighting. Book online.",
+  "desc": "Affordable, video-ready podcast studio in Noosaville on the Sunshine Coast from $80 an hour. RØDECaster Pro II, three mics, lights and a teleprompter.",
   "img": "https://files.leadconnectorhq.com/file/6b1fd46196391cdf19c1fbd5/podcast-2.jpg",
   "canonical": "https://www.theexchangenoosa.com.au/creative-exchange/podcast-studio-hire",
   "robots": "index, follow"
@@ -144,6 +153,33 @@
   "robots": "noindex, follow"
  },
  {
+  "path": "/event-space-hire",
+  "file": "event-space-hire",
+  "title": "Venue Hire Noosa & Sunshine Coast | The Exchange Noosa",
+  "desc": "Small venue hire in Noosaville on the Sunshine Coast for workshops, functions and events, 12 to 30 people. From $80 an hour, full day $350.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45bf5ee3737d2b84d19/event.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/event-space-hire",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/events",
+  "file": "events",
+  "title": "Events Noosa: What's On at The Exchange Noosa",
+  "desc": "Events in Noosa: photography masterclasses, creative networking, live music and Sip & Shop nights at The Exchange, Noosaville. See what's on and book.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45bf5ee3737d2b84d19/event.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/events",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/family-portraits",
+  "file": "family-portraits",
+  "title": "Family Portraits Noosa | The Exchange Noosa",
+  "desc": "Family photographer in Noosa on the Sunshine Coast. $795 in our Noosaville studio or $895 on location around Noosa. Ten edited images included.",
+  "img": "https://files.leadconnectorhq.com/file/6b29ad9a9e14be218e4ef51a/g-fam-01.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/family-portraits",
+  "robots": "index, follow"
+ },
+ {
   "path": "/fashion-exchange",
   "file": "fashion-exchange",
   "title": "Thrift & Pre-Loved Fashion Shopping Noosa | The Fashion Exchange",
@@ -171,12 +207,48 @@
   "robots": "index, follow"
  },
  {
+  "path": "/headshots",
+  "file": "headshots",
+  "title": "Headshot Photographer Noosa | The Exchange Noosa",
+  "desc": "Professional and corporate headshots in Noosa. The Mini Express Headshot: thirty minutes in our Noosaville studio, five edited images for LinkedIn, $450.",
+  "img": "https://files.leadconnectorhq.com/file/6b29ada19e14be218e4ef618/p-headshot-studio.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/headshots",
+  "robots": "index, follow"
+ },
+ {
   "path": "/join/virtual-office",
   "file": "join--virtual-office",
   "title": "Virtual Office Noosa | Business Address at The Exchange",
   "desc": "Use 29 Rene St Noosaville as your business address. Mail held at reception, collect any time. $50 a month plus GST, three month minimum.",
   "img": "https://files.leadconnectorhq.com/file/6b1fd4612c0940f4df67bfff/reception.jpg",
   "canonical": "https://www.theexchangenoosa.com.au/join/virtual-office",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/maternity",
+  "file": "maternity",
+  "title": "Maternity Photographer Noosa | The Exchange Noosa",
+  "desc": "Maternity and pregnancy photoshoots in Noosa. Our Noosaville studio, partner and kids welcome, ten edited images, $795. Best booked at 28 to 36 weeks.",
+  "img": "https://files.leadconnectorhq.com/file/6b29ad93b5461a1d581d4442/g-mat-07h.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/maternity",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/personal-branding",
+  "file": "personal-branding",
+  "title": "Personal Branding Photography Noosa | The Exchange Noosa",
+  "desc": "Personal branding photoshoots in Noosa. Our Noosaville studio, two outfits and ten edited images for your website and socials, $795.",
+  "img": "https://files.leadconnectorhq.com/file/6b29ada44175dfc20ac5552e/p-brand-hero.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/personal-branding",
+  "robots": "index, follow"
+ },
+ {
+  "path": "/sip-and-shop",
+  "file": "sip-and-shop",
+  "title": "Things to Do in Noosa: Sip & Shop Night | The Exchange",
+  "desc": "Something different to do in Noosa: your group has a whole pre-loved fashion store to itself in Noosaville. BYO drinks, 4 to 12 people, free to book.",
+  "img": "https://files.leadconnectorhq.com/file/6b1fd45bf900b61a0413539d/fashion.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/sip-and-shop",
   "robots": "index, follow"
  },
  {
@@ -192,7 +264,7 @@
   "path": "/work-exchange",
   "file": "work-exchange",
   "title": "Coworking & Private Offices Noosa, Noosaville | The Work Exchange",
-  "desc": "Coworking in Noosaville: hot desks from $45 a day, dedicated desks, a boardroom, and a private office by the half or full day from $45. Try a day free.",
+  "desc": "Coworking in Noosaville: hot desks from $45 a day, dedicated desks, a boardroom and private offices by the half or full day. Noosa locals, try a day free.",
   "img": "https://files.leadconnectorhq.com/file/6b1fd45df5ee3737d2b84d61/hotdesks.jpg",
   "canonical": "https://www.theexchangenoosa.com.au/work-exchange",
   "robots": "index, follow"
@@ -201,7 +273,7 @@
   "path": "/work-exchange-office",
   "file": "work-exchange-office",
   "title": "Private Offices for Rent Noosa, Noosaville | The Work Exchange",
-  "desc": "Seven private lockable offices in Noosaville, $210 to $480 a week plus GST. All leased now: join the waitlist, or book a private office by the day from $45.",
+  "desc": "Private lockable offices in Noosaville from $210 a week plus GST. Office 1 is available from January 2027, or book an office by the day from $45.",
   "img": "https://files.leadconnectorhq.com/file/6b1fd45df5ee3737d2b84d6d/office.jpg",
   "canonical": "https://www.theexchangenoosa.com.au/work-exchange-office",
   "robots": "index, follow"
