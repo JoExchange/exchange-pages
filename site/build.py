@@ -211,6 +211,7 @@ def page_html(meta, body):
 {robots}<meta property="og:title" content="{esc(meta.get('og_title', meta['title']))}">
 <meta property="og:description" content="{esc(meta['description'])}">
 <meta property="og:image" content="{og_img}">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="{canonical}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Exchange Noosa">
