@@ -196,7 +196,7 @@ def page_html(meta, body):
     header, sticky, visit = PARTS['header'], PARTS['sticky'], PARTS['visit']
     if meta.get('cta'):
         label, href = meta['cta']
-        trial = 'https://api.leadconnectorhq.com/booking/the-exchange/bp/free-trial">Locals Free Trial Day'
+        trial = 'https://api.leadconnectorhq.com/booking/the-exchange/bp/free-trial">Locals Free Desk Trial'
         header = header.replace('btn btn-ink" href="' + trial, 'btn btn-ink" href="%s">%s' % (href, label))
         sticky = sticky.replace('btn btn-work" href="' + trial, 'btn btn-ink" href="%s">%s' % (href, label))
         visit = visit.replace('btn btn-ink" href="' + trial, 'btn btn-ink" href="%s">%s' % (href, label))

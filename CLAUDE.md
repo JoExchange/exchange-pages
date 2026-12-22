@@ -28,7 +28,7 @@ Contact: hello@theexchangenoosa.com.au · 07 5448 1935 · Google Business Profil
 
 ### Headline rules
 
-1. **Headline case** for headlines ("Come for the Space.") **and for every button** ("Locals Free Trial Day", "Get Directions", "See What's Inside"). **Sentence case** for everything else: labels, plain text links, captions and body.
+1. **Headline case** for headlines ("Come for the Space.") **and for every button** ("Locals Free Desk Trial", "Get Directions", "See What's Inside"). **Sentence case** for everything else: labels, plain text links, captions and body.
    - Card links also use headline case: "Explore Coworking", "Explore the Studio", "Explore the Shop".
 2. **Use "&" instead of "and"** in headlines.
 3. **Two-line headlines:** the first line is standard, the second line is all italic. Example: "One Community," / *"Three Exchanges"*.
@@ -104,7 +104,7 @@ Contact: hello@theexchangenoosa.com.au · 07 5448 1935 · Google Business Profil
 - Use Jo's own copy. If you write new copy, keep it plain and specific, use Australian English, and use real numbers: prices, sizes, minutes to the river or beach.
 - Reviews are real Google reviews, copied word for word with the reviewer's name. Never write or edit a review. Long reviews cut to 5 lines with a "Read more" button.
 - The free trial offer is **your first day is free, for Noosa locals only**. Jo doesn't give free days to holiday makers. Every mention of the free day says locals (headline "Noosa Local? Your First Day Is Free."). Visitors are offered a $45 day pass or $129 week pass with a "Book a desk" link.
-- Free day buttons: "Locals Free Trial Day" in the header and phone sticky bar, "Locals: Book a Free Day" in page sections.
+- Free day buttons: "Locals Free Desk Trial" in the header and phone sticky bar, "Locals: Book a Free Day" in page sections.
 - **Call buttons:** a phone number beside a Book button is always a button too ("Call 07 5448 1935", outlined pill, `btn btn-line-acc`) with a `tel:+61754481935` link so it dials when tapped. Never a plain "Or call" text link.
 - Distances: **5 minutes to the river, 15 minutes to the beach.** Use these everywhere.
 - Lines Jo has approved: "Three Exchanges, One Community" (building section), "Work on the street level. / Create and shop on the lower level. / Same people, great community.", "Like working from home, but better." (Work panel).
