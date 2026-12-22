@@ -453,3 +453,5 @@ h1,h2,h3{letter-spacing:-.035em!important}
 @media (max-width:900px){.pricesplit.ps-align{grid-template-areas:"head" "body" "fig"}}
 @media (min-width:901px){.ps-align .ps-fig{margin-top:29px}}
 @media (max-width:640px){.cards.cards4{grid-template-columns:1fr}}
+/* Jo 22 Dec 2026: home hero kicker in bold black so it reads over the photo (pale pill keeps it readable on phones too) */
+.hero h1 .kicker{display:block;width:fit-content;color:var(--ink);font-weight:700;opacity:1;background:rgba(251,250,247,.92);padding:7px 16px;border-radius:999px}
