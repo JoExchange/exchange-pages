@@ -117,6 +117,15 @@
   "robots": "index, follow"
  },
  {
+  "path": "/creative-networking",
+  "file": "creative-networking",
+  "title": "Creative Networking Noosa: The Morning Exchange",
+  "desc": "Free creative networking in Noosaville for Noosa creatives. The Morning Exchange starts late January 2027 at The Creative Exchange. Register your interest.",
+  "img": "https://files.leadconnectorhq.com/file/6b29ad962bf6653359af4579/oc-group.jpg",
+  "canonical": "https://www.theexchangenoosa.com.au/creative-networking",
+  "robots": "index, follow"
+ },
+ {
   "path": "/day-booked",
   "file": "day-booked",
   "title": "Day booked | The Work Exchange",
@@ -273,7 +282,7 @@
   "path": "/work-exchange-office",
   "file": "work-exchange-office",
   "title": "Private Offices for Rent Noosa, Noosaville | The Work Exchange",
-  "desc": "Private lockable offices in Noosaville from $210 a week plus GST. Office 1 is available from January 2027, or book an office by the day from $45.",
+  "desc": "Private lockable offices in Noosaville from $210 a week plus GST. Office 1 free first week on a 6 month lease. Book a tour online.",
   "img": "https://files.leadconnectorhq.com/file/6b1fd45df5ee3737d2b84d6d/office.jpg",
   "canonical": "https://www.theexchangenoosa.com.au/work-exchange-office",
   "robots": "index, follow"
