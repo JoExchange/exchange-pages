@@ -31,3 +31,4 @@ Website settings > URL redirects (Permanent / 301). Old address on the left.
 | `/creative-exchange/success-257993` | `/creative-exchange/portrait-photography` |
 | `/creative-exchange/register-interest-689615` | `/creative-exchange` |
 | `/creative-exchange/success` | `/creative-exchange` |
+| `/book-collection` | `/fashion-exchange` |

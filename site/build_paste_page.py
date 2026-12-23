@@ -5,7 +5,7 @@ G = 'ghl'
 rd = lambda p: open(p, encoding='utf-8').read()
 order = ['home','work-exchange','work-exchange-office','work-exchange--pricelist','work-exchange--boardroom-hire',
          'creative-exchange','creative-exchange--studio-hire','creative-exchange--podcast-studio-hire',
-         'creative-exchange--portrait-photography','fashion-exchange','fashion-exchange-thrift-trail','book-collection',
+         'creative-exchange--portrait-photography','fashion-exchange','fashion-exchange-thrift-trail',
          'contact-us','join--virtual-office']
 pages = json.load(open(f'{G}/pages.json', encoding='utf-8'))
 for p in pages:

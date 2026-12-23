@@ -9,15 +9,6 @@
   "robots": "index, follow"
  },
  {
-  "path": "/book-collection",
-  "file": "book-collection",
-  "title": "Free Clothes Collection in Noosa | The Fashion Exchange",
-  "desc": "Book a free clothes collection in the Noosa area. Donate your pre-loved clothing and help give fashion a second life with The Fashion Exchange.",
-  "img": "https://files.leadconnectorhq.com/file/6b1fd45bf900b61a0413539d/fashion.jpg",
-  "canonical": "https://www.theexchangenoosa.com.au/book-collection",
-  "robots": "index, follow"
- },
- {
   "path": "/booking-confirmed",
   "file": "booking-confirmed",
   "title": "Free Trial Booked | The Work Exchange",
