@@ -1,0 +1,3 @@
+(function(){var t=document.getElementById('top'),b=t.querySelector('.menu-btn');
+b.addEventListener('click',function(){var o=t.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Close':'Menu';});})();
+(function(){document.querySelectorAll('.quote').forEach(function(f){var q=f.querySelector('blockquote');if(q.scrollHeight<=q.clientHeight+2)return;var m=document.createElement('button');m.className='more';m.type='button';m.textContent='Read more';m.setAttribute('aria-expanded','false');m.addEventListener('click',function(){var o=f.classList.toggle('open');m.textContent=o?'Show less':'Read more';m.setAttribute('aria-expanded',o);});q.after(m);});})();
