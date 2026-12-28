@@ -14,6 +14,7 @@ Front matter keys:
   schema       optional list of extra JSON-LD objects for this page
   faq          optional {"heading": "...", "groups": [{"title": "...", "items": [[q, a], ...]}]}
                rendered where {{faq}} sits, and turned into FAQPage schema
+  masterclass  true to show the masterclass button strip under the header (take it off after 20 Feb 2027)
   noindex      true for thank-you pages
   og_image     optional absolute image URL
 Placeholders in the HTML: {{faq}}, {{trial}}, {{reviews:work|creative|fashion|all}}.
@@ -37,7 +38,7 @@ def read(p):
     with open(os.path.join(ROOT, p), encoding='utf-8') as f:
         return f.read()
 
-PARTS = {n: read('partials/%s.html' % n) for n in ['header', 'footer', 'sticky', 'visit', 'trial']}
+PARTS = {n: read('partials/%s.html' % n) for n in ['header', 'footer', 'sticky', 'visit', 'trial', 'masterclass']}
 REVIEWS = json.loads(read('reviews.json'))
 BUSINESS = json.loads(read('business.json'))
 REDIRECTS = json.loads(read('redirects.json'))
@@ -228,7 +229,7 @@ def page_html(meta, body):
 <body class="t-{theme}">
 {TRACK_BODY if LIVE else ''}
 {header}
-{nav}
+{PARTS['masterclass'] if meta.get('masterclass') else ''}{nav}
 <main id="main">
 {body.strip()}
 {visit if not meta.get('no_visit') else ''}
