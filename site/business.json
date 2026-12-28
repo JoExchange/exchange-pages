@@ -84,6 +84,13 @@
      "validThrough": "2027-01-01",
      "opens": "00:00",
      "closes": "00:00"
+    },
+    {
+     "@type": "OpeningHoursSpecification",
+     "validFrom": "2027-01-26",
+     "validThrough": "2027-01-26",
+     "opens": "00:00",
+     "closes": "00:00"
     }
    ]
   },
