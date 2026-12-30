@@ -106,7 +106,7 @@ Contact: hello@theexchangenoosa.com.au · 07 5448 1935 · Google Business Profil
 - The free trial offer is **your first day is free, for Noosa locals only**. Jo doesn't give free days to holiday makers. Every mention of the free day says locals (headline "Noosa Local? Your First Day Is Free."). Visitors are offered a $45 day pass or $129 week pass with a "Book a desk" link.
 - Free day buttons: "Locals Free Desk Trial" in the header and phone sticky bar, "Locals: Book a Free Day" in page sections.
 - **Call buttons:** a phone number beside a Book button is always a button too ("Call 07 5448 1935", outlined pill, `btn btn-line-acc`) with a `tel:+61754481935` link so it dials when tapped. Never a plain "Or call" text link.
-- Distances: **5 minutes to the river, 15 minutes to the beach.** Use these everywhere.
+- Distances, always by car: **3 minutes' drive to Noosa Civic, 4 to the river, 9 to Sunshine Beach and 12 to Main Beach** (Jo, 30 Dec 2026). Use these everywhere.
 - Lines Jo has approved: "Three Exchanges, One Community" (building section), "Work on the street level. / Create and shop on the lower level. / Same people, great community.", "Like working from home, but better." (Work panel).
 - Booking and free-trial buttons link to the existing GHL booking pages. Keep those links working.
 
